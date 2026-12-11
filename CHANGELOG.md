@@ -7,11 +7,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- Añadir transcripción de **AC5** en `entregas/AC5/AC5.md` (análisis del sector de actividad)
-- Añadir transcripción de **AC6** en `entregas/AC6/AC6-transcripcion.txt` (análisis de soluciones y alternativas existentes): tres alternativas comparadas (plantilla Excel, libreta/Kakebo papel, método sobres) con tabla de criterios y conclusión; necesidad no cubierta: imposible anotar gastos en el momento
-- Añadir transcripción de **AC7** en `entregas/AC7/AC7.txt` (hipótesis de usuario y problema): usuario principal = familias que quieren anotar gastos y ceñirse a un presupuesto; problema = no pueden anotar los gastos inmediatamente porque la libreta/ordenador está en casa y la lleva un solo miembro; hipótesis formulada
 - Añadir transcripción de **AC8** en `entregas/AC8/AC8.md` (requisitos funcionales y no funcionales): 11 RF (RF-01 a RF-11) y 5 RNF (RNF-01 a RNF-05) con origen y priorización MoSCoW; imprescindibles los RF excepto reflexiones; dudas sobre implementar todos los RF
-
+- Añadir transcripción de **AC7** en `entregas/AC7/AC7.txt` (hipótesis de usuario y problema): usuario principal = familias que quieren anotar gastos y ceñirse a un presupuesto; problema = no pueden anotar los gastos inmediatamente porque la libreta/ordenador está en casa y la lleva un solo miembro; hipótesis formulada
+- Añadir transcripción de **AC6** en `entregas/AC6/AC6-transcripcion.txt` (análisis de soluciones y alternativas existentes): tres alternativas comparadas (plantilla Excel, libreta/Kakebo papel, método sobres) con tabla de criterios y conclusión; necesidad no cubierta: imposible anotar gastos en el momento
+- Añadir transcripción de **AC5** en `entregas/AC5/AC5.md` (análisis del sector de actividad): sector Finanzas familiares; actores (bancos/plataformas, influencers, plataformas educativas); ejemplos reales (MyInvestor, Robert Kiyosaki, Rankia); retos (poca info de ahorro, ahorro visto como paso previo a inversión, presupuesto como primer paso); foco en ahorro y colchón de seguridad coincide con el objetivo del proyecto
 - Inicializar repositorio Git local y conectarlo al remoto `git@github.com:JuanCarlosPoligonoSur/ProyectoFinal.git`
 - Añadir estructura base del proyecto: `.bob/`, `AGENTS.md`, `COMO-EMPEZAR.md`
 - Añadir entregas de la UD1 en `entregas/`:
@@ -22,11 +21,3 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
     - *Económico* — empobrecimiento relativo de la población (el sueldo mediano apenas ha crecido frente al coste de vida, fuente: INE); favorece la aplicación al aumentar la necesidad de ceñirse a un presupuesto
     - *Social* — auge del interés por las finanzas personales, la inversión y la libertad financiera (fuente: informe Banco Santander); amplía los usuarios potenciales ya concienciados con el control del gasto como primer paso
     - *Tecnológico* — adopción masiva del smartphone: 99,7 % de hogares españoles con smartphone, 96,3 % de personas entre 16 y 74 años conectadas a internet en los últimos 3 meses (fuente: INE); favorece directamente la viabilidad de la app
-  - **AC5 – Análisis del sector de actividad** (22/10/2026): sector **Finanzas familiares**
-    - *¿Quién forma parte del sector?* Bancos y plataformas de ahorro e inversión; influencers y divulgadores de finanzas personales; plataformas con contenido educativo de finanzas y economía personal
-    - *¿Qué productos/servicios se ofrecen?* Productos financieros (cuentas ahorro, fondos de inversión, ETFs, roboadvisors, PIAS, SIALP, CIALP); contenido de formación, cursos y referidos; publicidad, foros y avisos
-    - *¿A quién se dirige?* Familias y personas físicas concienciadas en incrementar su patrimonio, con foco en ahorro e inversión
-    - *Ejemplos reales:* MyInvestor (neobanco, vende productos financieros y educación financiera, fuente: myinvestor.es); Robert Kiyosaki (escritor y conferenciante, libros, conferencias, cursos y juegos, fuente: richdad.com); Rankia (plataforma web de educación y debates financieros, contenido, foros y publicidad, fuente: rankia.com)
-    - *Necesidades/retos del sector:* (1) la información sobre ahorro es menor que sobre inversión; (2) la mayoría de actores recomiendan ahorrar solo como paso previo a la inversión; (3) el primer paso recomendado para el ahorro es hacer un presupuesto y cumplirlo
-    - *Aspecto más relacionado con el proyecto:* la fase de ahorro y creación de un colchón de seguridad coincide plenamente con el objetivo del proyecto
-    - *¿Cambiaría algo del planteamiento?* No; el proyecto busca una herramienta de ahorro sencilla para finanzas personales; añadir un módulo de inversiones sería compatible pero desviaría el objetivo
