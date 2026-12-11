@@ -7,6 +7,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Añadir transcripción de **AC5** en `entregas/AC5/AC5.md` (análisis del sector de actividad)
+- Añadir transcripción de **AC6** en `entregas/AC6/AC6-transcripcion.txt` (análisis de soluciones y alternativas existentes): tres alternativas comparadas (plantilla Excel, libreta/Kakebo papel, método sobres) con tabla de criterios y conclusión; necesidad no cubierta: imposible anotar gastos en el momento
+- Añadir transcripción de **AC7** en `entregas/AC7/AC7.txt` (hipótesis de usuario y problema): usuario principal = familias que quieren anotar gastos y ceñirse a un presupuesto; problema = no pueden anotar los gastos inmediatamente porque la libreta/ordenador está en casa y la lleva un solo miembro; hipótesis formulada
+- Añadir transcripción de **AC8** en `entregas/AC8/AC8.md` (requisitos funcionales y no funcionales): 11 RF (RF-01 a RF-11) y 5 RNF (RNF-01 a RNF-05) con origen y priorización MoSCoW; imprescindibles los RF excepto reflexiones; dudas sobre implementar todos los RF
+
 - Inicializar repositorio Git local y conectarlo al remoto `git@github.com:JuanCarlosPoligonoSur/ProyectoFinal.git`
 - Añadir estructura base del proyecto: `.bob/`, `AGENTS.md`, `COMO-EMPEZAR.md`
 - Añadir entregas de la UD1 en `entregas/`:

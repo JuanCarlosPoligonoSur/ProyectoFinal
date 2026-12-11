@@ -1,0 +1,59 @@
+AC6 - ANÁLISIS DE SOLUCIONES Y ALTERNATIVAS EXISTENTES
+IES Polígono Sur — 22/10/2026
+========================================================
+
+1. ¿QUÉ NECESIDAD O PROBLEMA QUIERES ABORDAR?
+
+Fomentar el ahorro mediante el control de gastos ateniéndose a un presupuesto.
+
+
+2. INVESTIGA LAS SOLUCIONES O ALTERNATIVAS EXISTENTES
+
+ALTERNATIVA 1 - Nombre: Plantilla Excel
+  Descripción: Plantilla de apunte de gastos
+  ¿A quién va dirigida?: Familias
+  ¿Qué parte de la necesidad resuelve y cómo lo hace?: Resuelve necesidad apuntando gastos a posteriori en un PC.
+  ¿Qué aspectos resuelve especialmente bien?: Cuentas automáticamente cogiendo datos desde cada celda.
+  ¿Qué limitaciones o necesidades no cubiertas has encontrado?: Tienes que recordar cada gasto posteriormente.
+  Fuente consultada: Uso habitual Excel.
+
+ALTERNATIVA 2 - Nombre: Libreta de Cuentas / Kakebo Papel
+  Descripción: Libreta donde apunta el gasto
+  ¿A quién va dirigida?: Familias
+  ¿Qué parte de la necesidad resuelve y cómo lo hace?: Se apuntan los gastos manualmente en la libreta.
+  ¿Qué aspectos resuelve especialmente bien?: Sencillez de uso.
+  ¿Qué limitaciones o necesidades no cubiertas has encontrado?: El cálculo debe ser realizado por el usuario. Recordar cada gasto.
+  Fuente consultada: Uso habitual libreta de cuentas.
+
+ALTERNATIVA 3 - Nombre: Método Sobres
+  Descripción: Se hace presupuesto y se pone cada cantidad de dinero en sobres.
+  ¿A quién va dirigida?: Familias
+  ¿Qué parte de la necesidad resuelve y cómo lo hace?: Resuelve la aplicación del presupuesto, limitando físicamente el dinero.
+  ¿Qué aspectos resuelve especialmente bien?: Sin tarjeta de crédito y con dinero físico, es imposible saltarse pagos.
+  ¿Qué limitaciones o necesidades no cubiertas has encontrado?: Poco flexible; en el mundo actual, muchos pagos son digitales.
+  Fuente consultada: Artículo de la Caixa.
+
+
+3. COMPARA LAS ALTERNATIVAS
+
+Criterio               | Alt. 1 Plantilla Excel | Alt. 2 Libreta/Kakebo Papel | Alt. 3 Método Sobres
+-----------------------|------------------------|------------------------------|----------------------
+Facilidad de uso       | Media                  | Alta                         | Alta
+Coste                  | Bajo                   | Bajo                         | Bajo
+Personalización        | Alta                   | Alta                         | Bajo
+Rapidez / comodidad    | Bajo                   | Muy bajo                     | Muy bajo
+Accesibilidad          | N/A                    | N/A                          | N/A
+Fiabilidad             | Alta                   | Media                        | Alta
+Información disponible | Alta                   | Media                        | Baja
+Funciones relevantes   | Alta                   | Alta                         | Baja
+Portabilidad           | Media                  | Baja                         | N/A
+
+
+4. DESPUÉS DE COMPARAR LAS ALTERNATIVAS
+
+¿Qué aspectos parecen estar bien resueltos actualmente?
+  Esta cubierta la necesidad de controlar el presupuesto.
+
+¿Qué limitaciones o necesidades no cubiertas has detectado?
+  No es sencillo anotar los gastos conforme se producen, por lo que el usuario
+  debe recordar y anotar los gastos a posteriori.

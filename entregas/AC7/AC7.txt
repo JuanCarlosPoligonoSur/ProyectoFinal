@@ -1,0 +1,66 @@
+FIDES EMPRENDE                                          29/10/2026
+FPA Formación Profesional Andaluza — IES Polígono Sur
+
+07- HIPÓTESIS DE USUARIO Y PROBLEMA
+
+Hasta ahora has analizado el sector, el entorno y las soluciones que existen actualmente. El siguiente
+paso es concretar quién tiene realmente la necesidad o problema que quieres abordar y cómo lo vive.
+
+No pienses todavía en las funciones de tu aplicación. En esta actividad debes centrarte en la persona
+o tipo de usuario y en la situación que quieres mejorar.
+
+
+1. ¿QUIÉN ES TU USUARIO?
+(Describe el tipo de persona, colectivo u organización para quien podría ser útil tu proyecto. Evita
+respuestas demasiado generales como "todo el mundo", "las empresas" o "los estudiantes", concreta un
+poco más)
+
+Mi usuario principal sería: Familias que quieren anotar gastos y ceñirse a un presupuesto.
+
+
+2. ¿EN QUÉ SITUACIÓN APARECE EL PROBLEMA?
+(Describe cuándo, dónde o en qué circunstancia se encuentra el usuario con esa necesidad)
+
+En el momento de hacer un pago. Normalmente no se lleva la libreta o el ordenador encima.
+
+
+3. ¿QUÉ PROBLEMA O DIFICULTAD TIENE?
+(Explícalo desde el punto de vista del usuario)
+
+El usuario necesita / quiere / intenta... Anotar gastos para ceñirse a un presupuesto.
+
+Pero actualmente se encuentra con... que tiene que recordar los gastos en el momento en que se anota.
+
+Esto le provoca o dificulta... se olvidan gastos y obliga a dedicar tiempo semanal a la
+contabilidad familiar.
+
+
+4. ¿CÓMO LO RESUELVE AHORA?
+(Explica qué hace actualmente ese usuario para afrontar el problema. Puedes apoyarte en lo que
+descubriste en el análisis de soluciones y alternativas existentes)
+
+Ahora existen Kakebos/libretas a papel que pueden hacer el trabajo. También hay familias que usan
+hojas Excel para esta finalidad.
+
+
+5. ¿QUÉ CREES QUE VALORARÍA?
+(A partir de lo que sabes hasta ahora, indica qué aspectos crees que serían importantes para ese
+usuario a la hora de resolver el problema. Por ejemplo: rapidez, sencillez, comodidad, información
+clara, personalización, fiabilidad, accesibilidad, ahorro de tiempo, menor coste...)
+
+Inmediatez de anotar el gasto, que pudieva hacerse simultáneamente por distintas personas y
+automatización de las cuentas mensuales.
+
+
+6. FORMULA TU HIPÓTESIS DE PROBLEMA
+(Resume lo anterior en una frase)
+
+Creo que las familias interesadas en ceñirse al presupuesto familiar
+tiene el problema de no poder anotar los gastos inmediatamente
+cuando hacen compras,
+porque la libreta/ordenador está en casa. Dicha libreta suele estar mantenida
+por un solo miembro de la familia.
+
+Recuerda: esto es todavía una hipótesis. El siguiente paso será contrastarla con usuarios reales para
+comprobar si el problema existe, si es importante para ellos y si lo viven de la forma que tú has
+supuesto.
