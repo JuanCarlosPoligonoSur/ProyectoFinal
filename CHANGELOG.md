@@ -17,3 +17,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
     - *Económico* — empobrecimiento relativo de la población (el sueldo mediano apenas ha crecido frente al coste de vida, fuente: INE); favorece la aplicación al aumentar la necesidad de ceñirse a un presupuesto
     - *Social* — auge del interés por las finanzas personales, la inversión y la libertad financiera (fuente: informe Banco Santander); amplía los usuarios potenciales ya concienciados con el control del gasto como primer paso
     - *Tecnológico* — adopción masiva del smartphone: 99,7 % de hogares españoles con smartphone, 96,3 % de personas entre 16 y 74 años conectadas a internet en los últimos 3 meses (fuente: INE); favorece directamente la viabilidad de la app
+  - **AC5 – Análisis del sector de actividad** (22/10/2026): sector **Finanzas familiares**
+    - *¿Quién forma parte del sector?* Bancos y plataformas de ahorro e inversión; influencers y divulgadores de finanzas personales; plataformas con contenido educativo de finanzas y economía personal
+    - *¿Qué productos/servicios se ofrecen?* Productos financieros (cuentas ahorro, fondos de inversión, ETFs, roboadvisors, PIAS, SIALP, CIALP); contenido de formación, cursos y referidos; publicidad, foros y avisos
+    - *¿A quién se dirige?* Familias y personas físicas concienciadas en incrementar su patrimonio, con foco en ahorro e inversión
+    - *Ejemplos reales:* MyInvestor (neobanco, vende productos financieros y educación financiera, fuente: myinvestor.es); Robert Kiyosaki (escritor y conferenciante, libros, conferencias, cursos y juegos, fuente: richdad.com); Rankia (plataforma web de educación y debates financieros, contenido, foros y publicidad, fuente: rankia.com)
+    - *Necesidades/retos del sector:* (1) la información sobre ahorro es menor que sobre inversión; (2) la mayoría de actores recomiendan ahorrar solo como paso previo a la inversión; (3) el primer paso recomendado para el ahorro es hacer un presupuesto y cumplirlo
+    - *Aspecto más relacionado con el proyecto:* la fase de ahorro y creación de un colchón de seguridad coincide plenamente con el objetivo del proyecto
+    - *¿Cambiaría algo del planteamiento?* No; el proyecto busca una herramienta de ahorro sencilla para finanzas personales; añadir un módulo de inversiones sería compatible pero desviaría el objetivo
