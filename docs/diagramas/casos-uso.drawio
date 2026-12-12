@@ -1,0 +1,111 @@
+<mxfile>
+  <diagram name="Casos de uso">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Límite del sistema -->
+        <mxCell id="sys" value="Kakebo Móvil" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="200" y="60" width="700" height="700" as="geometry" />
+        </mxCell>
+
+        <!-- Actor: Usuario no registrado -->
+        <mxCell id="a1" value="Usuario&#xa;no registrado" style="shape=umlActor;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="60" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Actor: Usuario registrado -->
+        <mxCell id="a2" value="Usuario&#xa;registrado" style="shape=umlActor;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="360" width="60" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Actor: Sistema (servidor) -->
+        <mxCell id="a3" value="Sistema&#xa;(servidor)" style="shape=umlActor;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="980" y="360" width="60" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- CU-00: Registrarse e iniciar sesión -->
+        <mxCell id="cu00" value="CU-00&#xa;Registrarse e iniciar sesión" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="110" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- CU-01: Configurar el mes -->
+        <mxCell id="cu01" value="CU-01&#xa;Configurar el mes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="110" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- CU-02: Registrar gasto diario -->
+        <mxCell id="cu02" value="CU-02&#xa;Registrar gasto diario" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="270" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- CU-03: Consultar estadísticas -->
+        <mxCell id="cu03" value="CU-03&#xa;Consultar estadísticas" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="270" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- CU-04: Realizar reflexión mensual -->
+        <mxCell id="cu04" value="CU-04&#xa;Realizar reflexión mensual" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="440" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- CU-05: Acceder desde otro dispositivo -->
+        <mxCell id="cu05" value="CU-05&#xa;Acceder desde otro dispositivo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="440" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- CU-06: Restablecer contraseña -->
+        <mxCell id="cu06" value="CU-06&#xa;Restablecer contraseña" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="410" y="610" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Flechas Actor no registrado → CU-00 -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a1" target="cu00" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flechas Actor no registrado → CU-06 -->
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a1" target="cu06" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flechas Actor registrado → CU-01 -->
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a2" target="cu01" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flechas Actor registrado → CU-02 -->
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a2" target="cu02" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flechas Actor registrado → CU-03 -->
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a2" target="cu03" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flechas Actor registrado → CU-04 -->
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a2" target="cu04" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flechas Actor registrado → CU-05 -->
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a2" target="cu05" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Sistema → CU-03 (genera estadísticas) -->
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a3" target="cu03" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Sistema → CU-05 (sincroniza datos) -->
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a3" target="cu05" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

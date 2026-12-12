@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Crear `docs/diagramas/casos-uso.drawio` y `docs/diagramas/er.drawio` — XML válido; pendiente exportar PNG desde draw.io
 - Crear `docs/adr/0004-stack-tecnologico.md` con justificación de React Native + Node.js + PostgreSQL frente a alternativas — validado por el alumno
 - Crear `docs/04-planificacion.md` con cronograma de 5 fases, desglose de tareas con estimación de horas, diagrama de Gantt en Mermaid y estrategia Git (ramas feature/, Conventional Commits, etiquetas por hito) — validado por el alumno
 - Crear `docs/03-especificacion-diseno.md` con arquitectura cliente-servidor, mapa de navegación y descripción de 6 pantallas, modelo E-R (9 entidades) y modelo relacional (10 tablas SQL) — validado por el alumno
