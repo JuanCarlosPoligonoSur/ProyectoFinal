@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Añadir transcripciones en Markdown de **AC1** (`entregas/AC1/AC1.md`), **AC2** (`entregas/AC2/AC2.md`), **AC3** (`entregas/AC3/AC3.md`) y **AC4** (`entregas/AC4/AC4.md`) a partir de los `.docx` originales, con formato coherente: título `# ACn – …`, fecha en cursiva, secciones numeradas y tablas donde aplica
+- Convertir transcripciones de **AC6** (`entregas/AC6/AC6.md`) y **AC7** (`entregas/AC7/AC7.md`) de `.txt` a `.md` con el mismo formato unificado que el resto de entregas
 - Añadir transcripción de **AC8** en `entregas/AC8/AC8.md` (requisitos funcionales y no funcionales): 11 RF (RF-01 a RF-11) y 5 RNF (RNF-01 a RNF-05) con origen y priorización MoSCoW; imprescindibles los RF excepto reflexiones; dudas sobre implementar todos los RF
 - Añadir transcripción de **AC7** en `entregas/AC7/AC7.txt` (hipótesis de usuario y problema): usuario principal = familias que quieren anotar gastos y ceñirse a un presupuesto; problema = no pueden anotar los gastos inmediatamente porque la libreta/ordenador está en casa y la lleva un solo miembro; hipótesis formulada
 - Añadir transcripción de **AC6** en `entregas/AC6/AC6-transcripcion.txt` (análisis de soluciones y alternativas existentes): tres alternativas comparadas (plantilla Excel, libreta/Kakebo papel, método sobres) con tabla de criterios y conclusión; necesidad no cubierta: imposible anotar gastos en el momento
