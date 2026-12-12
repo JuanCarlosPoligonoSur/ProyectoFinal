@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Crear `docs/04-planificacion.md` con cronograma de 5 fases, desglose de tareas con estimación de horas, diagrama de Gantt en Mermaid y estrategia Git (ramas feature/, Conventional Commits, etiquetas por hito) — validado por el alumno
 - Crear `docs/03-especificacion-diseno.md` con arquitectura cliente-servidor, mapa de navegación y descripción de 6 pantallas, modelo E-R (9 entidades) y modelo relacional (10 tablas SQL) — validado por el alumno
 - Crear `docs/adr/0001-categorias-fijas.md`, `docs/adr/0002-cuenta-hogar-compartido.md`, `docs/adr/0003-herencia-configuracion-mensual.md`
 - Crear `docs/02-analisis-requisitos.md` con RF (incluyendo RF-12 registro/login y RF-13 recuperación contraseña), RNF con métricas verificables y 7 casos de uso (CU-00 a CU-06) con fichas completas — validado por el alumno
