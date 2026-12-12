@@ -1,0 +1,40 @@
+1.	Introducción.
+a.	Definición del problema
+b.	Antecedentes
+c.	Objetivos
+d.	Estudio de mercado
+
+2.	Análisis de Requisitos
+a.	Requisitos funcionales
+b.	Requisitos no funcionales (rendimiento, seguridad, usabilidad, etc.)
+c.	Casos de uso
+
+3.	Especificación de Diseño
+ii.	Wireframes o prototipos de interfaz 
+b.	Diseño de datos
+i.	Modelo entidad-relación (ER)
+ii.	Modelo relacional de la base de datos
+
+
+4.	Planificación y Gestión del Proyecto
+c.	Diagrama de Gantt o similar (hasta la entrega de mayo)
+d.	Control de versiones 
+
+
+
+
+
+
+
+
+Casos de uso:
+
+https://rcasalla.gitbooks.io/libro-desarrollo-de-software/content/libro/temas/t_requerimientos/req_casosuso.html
+
+
+Wireframes o prototipos de la aplicación:
+
+●	https://www.eniun.com/prototipos-diseno-interfaces-web/
+●	Figma
+●	Wireframe.cc
+
