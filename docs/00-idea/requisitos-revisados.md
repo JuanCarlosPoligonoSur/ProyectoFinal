@@ -16,6 +16,7 @@ Creo que las familias que quieren controlar sus gastos tienen el problema de aba
 
 | ID    | Requisito funcional                                                                       | Origen                                      |
 |-------|-------------------------------------------------------------------------------------------|---------------------------------------------|
+| RF-12 | El usuario podrá registrarse con correo electrónico y contraseña, e iniciar y cerrar sesión. | Necesidad del sistema (RF-11)            |
 | RF-01 | El usuario podrá gestionar sus ingresos mensuales.                                        | Hipótesis de usuario                        |
 | RF-02 | El usuario podrá gestionar sus gastos fijos mensuales.                                    | Hipótesis de usuario                        |
 | RF-03 | El usuario podrá gestionar su presupuesto mensual.                                        | Hipótesis de usuario                        |
@@ -58,6 +59,7 @@ Creo que las familias que quieren controlar sus gastos tienen el problema de aba
 | RF-09  | Should             | Should             | Conecta con el problema del abandono detectado en entrevistas |
 | RF-10  | Should             | Should             | Capa adicional sobre la reflexión mensual; menos urgente |
 | RF-11  | Must               | Must               | Validado por Vicente (entrevista 2); justificación técnica DAM (backend + API REST) |
+| RF-12  | —                  | **Must**           | Sin registro de usuario no hay cuenta ni sincronización posible |
 | RNF-01 | Should             | Should             | —                 |
 | RNF-02 | Should             | Should             | —                 |
 | RNF-03 | Should             | **Must**           | RF-11 implica datos en servidor; sin autenticación cualquier usuario accedería a datos financieros ajenos |
@@ -65,7 +67,7 @@ Creo que las familias que quieren controlar sus gastos tienen el problema de aba
 | RNF-05 | Must               | Must               | —                 |
 | RNF-06 | —                  | **Must**           | Requisito del profesor; verificable en revisión del proyecto |
 
-**Distribución revisada: 8 Must · 5 Should · 1 Could**
+**Distribución revisada: 9 Must · 5 Should · 1 Could**
 *(Original: 9 Must · 4 Should · 1 Could)*
 
 ---

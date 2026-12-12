@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Crear `docs/02-analisis-requisitos.md` con RF (incluyendo RF-12 registro/login), RNF con métricas verificables y 6 casos de uso (CU-00 a CU-05) con fichas completas — validado por el alumno
 - Crear `docs/01-introduccion.md` con definición del problema, antecedentes (método Kakebo y competencia directa), 6 objetivos específicos y estudio de mercado con tabla comparativa — validado por el alumno
 - Crear `docs/hitos.md` con calendario de hitos, datos de planificación y contenido exigido para el Hito 1
 - Crear `docs/00-idea/idea-pulida.md` con ficha resumen del proyecto: usuario, hipótesis, cómo se resuelve hoy, propuesta de valor, alcance mínimo (8 Must), cambios respecto a entregas originales y riesgos; cierre de la fase Asesor de Negocio
