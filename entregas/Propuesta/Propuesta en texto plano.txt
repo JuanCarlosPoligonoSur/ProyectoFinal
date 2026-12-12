@@ -1,0 +1,91 @@
+1.	Título del Proyecto
+El título de mi proyecto es Kakebo Mobile: Controla tus gastos.
+2.	Justificación del proyecto
+Durante los últimos años, existe un interés creciente en la sociedad sobre la gestión de las finanzas personales, la libertad financiera y el control de gastos. 
+
+Existen múltiples sistemas para gestionar la contabilidad familiar hoy día, siendo el libro de cuentas o la hoja de cálculo las más extendidas. Mi proyecto se basa en el método Kakebo/Kakeibo, inventado por la periodista japonesa Motoko Hani en 1904.
+
+En este método consiste en anotar, a principios de mes, los ingresos y los gastos necesarios para el mes en curso y decide algún tipo de objetivo de ahorro.  Luego, el usuario registra sus propios gastos a diario categorizados, que se suman primero al final de la semana y luego al final del mes. Al final del mes, se escribe un resumen de los gastos del mes. Además de los gastos e ingresos, se escriben pensamientos y observaciones con el objetivo de tomar conciencia acerca de lo gastado. 
+
+El «kakeibo» puede comprarse o hacerlo uno mismo. Este sistema en papel tiene la desventaja que esos gastos, que pueden haber sido realizados por distintas personas de la familia, deben ser recordardos y anotados al llegar a casa. 
+
+3.	Objetivos
+
+El objetivo de mi proyecto es construir una app para móvil que replique el sistema Kakebo, pero eliminando algunas de las limitaciones inherentes al sistema tradicional donde se usa una libreta física. 
+
+La primera limitación es que la libreta física no puede transportarse fácilmente mientras se están haciendo las compras. El usuario debe dedicar tiempo al llegar a casa para recordar y anotar los gastos en el Kakebo físico. Esta limitación queda superada gracias formato de una app móvil, que el usuario lleva consigo en el momento de la compra y puede incorporar el hábito de pagar y apuntar el gasto al mismo tiempo.
+
+Otra ventaja que tiene usar el Kakebo versión móvil es que puede accederse a la misma cuenta por varios usuarios de la familia de forma simultánea, de manera que se puedan anotar los gastos desde distintos dispositivos y estén todos actualizados instantáneamente.
+
+Según lo expuesto anteriormente, las funcionalidades principales de la aplicación será el control de gastos de gastos de la familia, estableciendo unos ingresos mensuales, unos gastos fijos, un objetivo de ahorro y el registro de todos los gastos de la familia categorizados. La aplicación generará automáticamente gráficas mensuales y anuales de gastos y permitirá la anotación de reflexiones y objetivos personales.
+
+4.	Estudio de mercado
+
+En el mercado existen diversas alternativas a la aplicación, tanto en formato físico como digital.
+
+Actualmente, el método Kakebo cuenta con presencia en el mercado a través de libros y libretas de contabilidad doméstica que se comercializan en librerías, grandes superficies y tiendas online. Existen diferentes ediciones de Kakebo publicadas por editoriales, que se renuevan y venden anualmente debido al interés de los consumidores por organizar sus finanzas personales y mejorar sus hábitos de ahorro. Además de estos productos, también existe una demanda de agendas financieras, planificadores de presupuestos y libros de cuentas destinados al control de la economía familiar. Esto demuestra que existe un público interesado en utilizar herramientas que faciliten la planificación económica y el seguimiento de los gastos domésticos.
+ 
+
+Por otro lado, con el crecimiento del uso de los dispositivos móviles, han aparecido numerosas aplicaciones destinadas al control de las finanzas personales y familiares. Algunas de las más conocidas son Wallet, Fintonic, Goodbudget y YNAB, que permiten registrar gastos e ingresos, establecer presupuestos, consultar estadísticas y definir objetivos de ahorro. 
+
+También existen aplicaciones específicas basadas en el método Kakebo, que trasladan su funcionamiento tradicional al entorno digital. Estas soluciones demuestran que existe un mercado de aplicaciones orientadas a la gestión económica personal. Kakebo Mobile pretende formar parte de este mercado ofreciendo una herramienta centrada especialmente en la economía familiar compartida, permitiendo que varios miembros de una misma familia puedan registrar gastos desde sus propios dispositivos y consultar la información actualizada en tiempo real.
+
+He probado varias aplicaciones de Kakebo, voy a describir 2 con distintos enfoques:
+
+1.	Kakebo 
+
+
+Esta aplicación tiene una estética cuidada, permite interactuar con chatbot y dictar ordenes mediante IA. A diferencias de otras aplicaciones, permite categorizar los gastos en múltiples categorías. La sincronización entre dispositivos y por consiguiente, poder utilizar la misma cuenta entre varios miembros de la familia, es una característica solo disponible mediante suscripción.
+
+
+
+                 
+             
+
+
+ 2 Kakeibo
+
+
+Esta aplicación tiene una estética más seria, una sección propia de reflexiones y permite configurar recordatorios para apuntar los gastos o reflexiones mensuales.  Permite exportar CSV con los datos, e importarlos en la versión de suscripción.
+La aplicación no permite sincronizar los datos entre distintos dispositivos ya que los datos permanecen almacenados en el propio teléfono. No permite aumentar las categorías de gastos, ciñéndose a las 4 categorías tradicionales del método Kakebo.
+  
+            
+
+5. Funcionalidades
+
+ID	Requisito funcional	Origen
+RF-01	El usuario podrá gestionar sus ingresos mensuales.	Hipótesis de usuario 
+RF-02	El usuario podrá gestionar sus gastos fijos mensuales.	Hipótesis de usuario
+RF-03	El usuario podrá gestionar su presupuesto mensual.	Hipótesis de usuario
+RF-04	El usuario podrá gestionar sus objetivos mensuales.	Hipótesis de usuario
+RF-05	El usuario podrá gestionar sus gastos diarios.	Hipótesis de usuario
+RF-06	El usuario podrá consultar sus gastos semanales.	Hipótesis de usuario
+RF-07	El usuario podrá consultar los datos y estadísticas mensuales	Hipótesis de usuario
+RF-08	El usuario podrá consultar los datos y estadísticas anuales.	Hipótesis de usuario
+RF-09	El usuario pòdrá gestionar la reflexión mensual	Hipótesis de usuario
+RF-10	El usuario podrá gestionar la reflexión anual	Hipótesis de usuario
+RF-11	Varios usuarios podrán usar simultáneamente la misma cuenta desde distintos dispositivos.	Decisión técnica inicial.
+RF-12	La aplicación tendrá una estética atractiva similar a los kakebos físicos.	Decisión diseño interfaz
+RF-13	El acceso de usuario a la aplicación requerirá autenticación mediante usuario y contraseña.	Decisión técnica inicial
+
+
+
+ID	Categoría	Requisito no funcional	Origen
+RNF-01	Usabilidad	Un usuario nuevo deberá poder guardar un presupuesto sin ayuda en menos de 3 minutos	Hipótesis de usuario
+RNF-02	Rendimiento	La consulta de gastos semanales deberá mostrarse en menos de 2 segundos en condiciones normales de uso.	Decisión inicial del proyecto
+RNF-03	Accesibilidad	La interfaz deberá permitir aumentar el tamaño del texto sin impedir el uso de sus funciones principales.	Hipótesis de usuario
+RNF-04	Portabilidad	La aplicación móvil deberá poder usarse en IOS y Android	Decisión técnica inicial
+ 
+6. Propuesta de Planificación
+ 
+ 
+
+
+ 
+7. Propuesta de tecnologías y arquitectura.
+La arquitectura de la aplicación seguirá un modelo cliente-servidor, en el que la lógica de negocio estará repartida entre la aplicación móvil y el servidor. 
+
+Por un lado, la aplicación, desarrollada con React Native y TypeScript, se encargará de la interfaz de usuario, la validación de los formularios y los cálculos necesarios para mostrar la información, como los totales de ingresos y gastos, los presupuestos disponibles y las estadísticas. Por otro lado, el servidor expondrá una API REST que permitirá la comunicación con la aplicación y se encargará de gestionar las operaciones sobre los datos, comprobar los permisos de acceso y garantizar la integridad de la información. 
+
+Finalmente, los datos se almacenarán de forma centralizada en una base de datos PostgreSQL alojada en el servidor, permitiendo que los usuarios puedan acceder a la misma información desde distintos dispositivos.
+     

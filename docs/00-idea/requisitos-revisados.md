@@ -36,9 +36,10 @@ Creo que las familias que quieren controlar sus gastos tienen el problema de aba
 |--------|---------------|------------------------------------------------------------------------------------------------------------|-------------------------------|
 | RNF-01 | Usabilidad    | Un usuario nuevo deberá poder guardar un presupuesto sin ayuda en menos de 3 minutos.                      | Hipótesis de usuario          |
 | RNF-02 | Rendimiento   | La consulta de gastos semanales deberá mostrarse en menos de 2 segundos en condiciones normales de uso.    | Decisión inicial del proyecto |
-| RNF-03 | Seguridad     | El acceso de usuario a la aplicación requerirá autenticación mediante usuario y contraseña.                | Necesidad del sistema         |
+| RNF-03 | Seguridad     | El acceso de usuario a la aplicación requerirá autenticación mediante usuario y contraseña.                | Necesidad del sistema (RF-11) |
 | RNF-04 | Accesibilidad | La interfaz deberá permitir aumentar el tamaño del texto sin impedir el uso de sus funciones principales.  | Hipótesis de usuario          |
 | RNF-05 | Portabilidad  | La aplicación móvil deberá poder usarse en iOS y Android.                                                  | Decisión técnica inicial      |
+| RNF-06 | Usabilidad    | La interfaz deberá seguir la estética visual del Kakebo tradicional en papel (paleta de colores, tipografía y distribución de elementos coherentes con el método). | Requisito del profesor / decisión de diseño |
 
 ---
 
@@ -62,8 +63,9 @@ Creo que las familias que quieren controlar sus gastos tienen el problema de aba
 | RNF-03 | Should             | **Must**           | RF-11 implica datos en servidor; sin autenticación cualquier usuario accedería a datos financieros ajenos |
 | RNF-04 | Could              | Could              | —                 |
 | RNF-05 | Must               | Must               | —                 |
+| RNF-06 | —                  | **Must**           | Requisito del profesor; verificable en revisión del proyecto |
 
-**Distribución revisada: 7 Must · 5 Should · 1 Could**
+**Distribución revisada: 8 Must · 5 Should · 1 Could**
 *(Original: 9 Must · 4 Should · 1 Could)*
 
 ---
