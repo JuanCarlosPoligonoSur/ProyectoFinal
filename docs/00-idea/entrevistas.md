@@ -111,7 +111,39 @@
 
 ---
 
-## Resumen de hallazgos (6 entrevistas)
+## Entrevista 7 — Papá
+
+**Perfil:** Hombre, lleva las cuentas del hogar junto con su pareja, con libreta.
+
+| Pregunta | Respuesta |
+|---|---|
+| Control de gastos | Sí. Anotan los gastos en una libreta. |
+| Gasto no apuntado | Ayer. Estuvieron de viaje y no pudieron anotar los gastos. |
+| ¿Solo o en familia? | Lo llevan él y su mujer. Se sientan los dos juntos. |
+| Apps o Excel | No. |
+| Frustración | Ninguna técnica. *"Hay que ser perseverante."* |
+
+**Conclusión:** Usuario objetivo claro. Confirma las tres hipótesis simultáneamente: lleva cuentas con libreta, con otro miembro del hogar y tuvo un gasto no anotado ayer mismo por estar fuera de casa. Su frustración no es con la herramienta sino con la constancia — refuerza el problema del abandono.
+
+---
+
+## Entrevista 8 — Nerea
+
+**Perfil:** Mujer, lleva las cuentas sola (antes en pareja). Usa grupo de WhatsApp como método de registro.
+
+| Pregunta | Respuesta |
+|---|---|
+| Control de gastos | Más o menos. Los gastos fijos los tiene anotados en un grupo personal de WhatsApp. |
+| Gasto no apuntado | Los gastos hormiga. *"Es día 12 y ya estoy a final de mes."* |
+| ¿Solo o en familia? | Ahora sola. Antes con su pareja en el mismo grupo de WhatsApp. |
+| Apps o Excel | Usaba Fintonic pero se liaba con varias cuentas y transferencias internas — no hacía el cómputo total correcto. |
+| Frustración | Que la otra persona no anotara los gastos. Que no se pudieran anotar gastos en efectivo. |
+
+**Conclusión:** Usuario objetivo muy claro. Aporta tres insights nuevos: (1) los **gastos hormiga** son el problema más inmediato (pequeños gastos que no se anotan y agotan el presupuesto sin darse cuenta); (2) **Fintonic falló** no por mala app sino porque la automatización bancaria se confunde con cuentas múltiples y transferencias internas — confirma que el enfoque manual de Kakebo es una ventaja; (3) **la pareja no anotaba** — confirma directamente el problema de coordinación familiar (RF-11).
+
+---
+
+## Resumen de hallazgos (8 entrevistas)
 
 | Persona | ¿Es el usuario? | Insight clave |
 |---|---|---|
@@ -121,21 +153,25 @@
 | Nico | ❌ | No siente necesidad, le sobra algo cada mes |
 | Fani | ❌ | Gestiona "de cabeza", sin frustración |
 | Juan de Dios | ❌ | Quiere automatización e integración bancaria, no anotación manual |
+| Papá | ✅ | Libreta en pareja, gasto no anotado ayer por viaje — confirma las 3 hipótesis |
+| Nerea | ✅ | Gastos hormiga, Fintonic se lió con cuentas múltiples, pareja no anotaba |
 
 ### ¿Qué se confirma?
-- **4 de 6 personas no tienen el problema** — confirma que el usuario no es "todo el mundo".
-- **La hipótesis de AC7 se confirma**: en los hogares donde se lleva control, suele ser un solo miembro quien lo gestiona (Tita Carmen, Vicente, Juan de Dios).
-- **La sincronización entre dispositivos es una frustración real** — Vicente lo confirma con un caso concreto y detallado.
-- **El usuario de Kakebo Móvil es alguien dispuesto a anotar manualmente** — Juan de Dios confirma indirectamente que quien quiere automatización no es el perfil objetivo.
+- **4 de 8 personas no tienen el problema** — confirma que el usuario no es "todo el mundo".
+- **La hipótesis de AC7 se confirma con solidez**: libreta en pareja (Papá), pareja que no anotaba (Nerea, Tita Carmen), gasto olvidado por estar fuera de casa (Papá).
+- **La sincronización entre dispositivos es una frustración real y confirmada** — Vicente (fallo técnico), Nerea (pareja no anotaba), Papá (no pudo anotar de viaje).
+- **El usuario de Kakebo Móvil es alguien dispuesto a anotar manualmente** — Nerea confirma que Fintonic (automático) falló por confusión con cuentas múltiples; el enfoque manual es una ventaja, no una limitación.
+- **Los gastos hormiga son un problema concreto** — Nerea: "es día 12 y ya estoy a final de mes". RF-05 (registro inmediato) es la respuesta directa.
 
 ### ¿Qué se desmiente o matiza?
-- La hipótesis asumía que el problema era "no poder anotar en el momento". Las entrevistas añaden un segundo problema igual de importante: **el abandono del hábito** (Tita Carmen).
-- La sincronización no es solo "varios miembros a la vez" — también es "un mismo usuario en varios dispositivos a lo largo del tiempo" (Vicente).
+- La hipótesis asumía que el problema era "no poder anotar en el momento". Las entrevistas añaden dos problemas adicionales: **el abandono del hábito** (Tita Carmen, Papá: "hay que ser perseverante") y **los gastos hormiga** (Nerea).
+- La sincronización no es solo "varios miembros a la vez" — también es "un mismo usuario en varios dispositivos a lo largo del tiempo" (Vicente) y "poder anotar cuando no estás en casa" (Papá).
 
 ### ¿Qué ha sorprendido?
 - *"Ya tengo la idea de que ahorrar es imposible"* (Tita Carmen) — la desmotivación es una barrera más profunda que la herramienta.
-- Que alguien con un sistema tan rudimentario como una libreta con dos columnas lo mantenga durante años, mientras otros con herramientas más sofisticadas lo abandonan.
+- Que Fintonic (app con integración bancaria automática) falle precisamente por ser demasiado automática — confirma el nicho del enfoque manual consciente.
 - Que la mayoría de personas sin control de gastos no lo viven como un problema — simplemente no les interesa el control detallado.
+- Nerea usa un **grupo de WhatsApp** como herramienta de control — demuestra que la gente improvisa soluciones cuando no encuentra algo adecuado.
 
 ---
 
