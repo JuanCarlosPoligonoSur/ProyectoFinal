@@ -18,8 +18,9 @@ Los requisitos funcionales describen qué debe poder hacer el usuario con la apl
 | RF-09 | El usuario podrá gestionar la reflexión mensual.                                         | Should  | CU-04       |
 | RF-10 | El usuario podrá gestionar la reflexión anual.                                           | Should  | CU-04       |
 | RF-11 | Varios usuarios podrán usar la misma cuenta desde distintos dispositivos simultáneamente.| Must    | CU-05       |
+| RF-13 | El usuario podrá solicitar el restablecimiento de su contraseña por correo electrónico.  | Should  | CU-06       |
 
-**Distribución MoSCoW (RF):** 7 Must · 3 Should · 1 Could · 0 Won't
+**Distribución MoSCoW (RF):** 7 Must · 4 Should · 1 Could · 0 Won't
 
 ### Justificación de prioridades
 
@@ -135,6 +136,20 @@ Los requisitos no funcionales definen las restricciones de calidad del sistema. 
 | **Flujo principal** | 1. El usuario accede a la sección de reflexión. 2. La app muestra las cuatro preguntas del método Kakebo. 3. El usuario responde a cada pregunta. 4. Guarda la reflexión. |
 | **Flujo alternativo A** | El usuario puede dejar algunas preguntas sin responder y guardar igualmente. |
 | **Postcondiciones** | La reflexión queda registrada y asociada al mes en curso. |
+
+---
+
+#### CU-06 — Restablecer contraseña
+
+| Campo | Descripción |
+|---|---|
+| **Actor principal** | Usuario registrado |
+| **RF cubiertos** | RF-13 |
+| **Precondiciones** | El usuario tiene una cuenta registrada y hay conexión a internet. |
+| **Flujo principal** | 1. El usuario pulsa "¿Olvidaste tu contraseña?" en la pantalla de login. 2. Introduce su correo electrónico. 3. La app envía un email con un enlace de restablecimiento. 4. El usuario abre el enlace y establece una nueva contraseña. 5. La app confirma el cambio e inicia sesión. |
+| **Flujo alternativo A** | Si el correo no está registrado, la app muestra el mismo mensaje de confirmación (por seguridad, no revela si el email existe). |
+| **Flujo alternativo B** | Si el enlace ha caducado (más de 1 hora), la app informa y permite solicitar un nuevo enlace. |
+| **Postcondiciones** | El usuario puede iniciar sesión con su nueva contraseña. |
 
 ---
 
