@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Crear `docs/00-idea/idea-pulida.md` con ficha resumen del proyecto: usuario, hipótesis, cómo se resuelve hoy, propuesta de valor, alcance mínimo (8 Must), cambios respecto a entregas originales y riesgos; cierre de la fase Asesor de Negocio
 - Crear `docs/00-idea/propuesta-valor.md` con Value Proposition Canvas completo: perfil de usuario, mapa de valor, encaje frente a alternativas y frase de propuesta de valor validada
 - Crear `docs/00-idea/requisitos-revisados.md` con priorización MoSCoW revisada (8 Must · 5 Should · 1 Could vs. 9 Must originales), hipótesis actualizada, núcleo mínimo de 6 RF, RNF-03 subido a Must y RNF-06 (estética Kakebo) añadido como Must
 - Crear `docs/00-idea/diagnostico.md` con diagnóstico crítico de AC1–AC8, tabla de coherencia entre documentos y los 3 problemas principales ordenados por gravedad
