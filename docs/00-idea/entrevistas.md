@@ -79,18 +79,54 @@
 
 ---
 
-## Entrevista 5 — Pendiente
+## Entrevista 5 — Fani
 
-Perfil previsto: persona que lleva el control de gastos en cuartillas de papel desde 1994. Hábito muy consolidado.
+**Perfil:** Mujer, entorno cercano.
+
+| Pregunta | Respuesta |
+|---|---|
+| Control de gastos | No. Saben que tienen unos gastos fijos al mes; el resto del sueldo es para comer, ocio y ahorrar. |
+| Gasto no apuntado | No aplica — no lleva control detallado. |
+| ¿Solo o en familia? | — |
+| Apps o Excel | — |
+| Frustración | Ninguna — no usa ningún método. |
+
+**Conclusión:** No es el usuario objetivo. Gestiona "de cabeza" igual que Miguel y Nico.
 
 ---
 
-## Resumen de hallazgos (parcial, con 4 entrevistas)
+## Entrevista 6 — Juan de Dios
+
+**Perfil:** Hombre, situación financiera compleja (5 cuentas bancarias, cuentas en el extranjero, Revolut, hipoteca).
+
+| Pregunta | Respuesta |
+|---|---|
+| Control de gastos | Sí. Hoja de Excel con 5 cuentas reflejadas (dos en Arabia Saudita, Revolut, hipoteca y cuenta bancaria española). |
+| Gasto no apuntado | — |
+| ¿Solo o en familia? | Solo él. Comenta que "todo el mundo que está fuera tiene que llevar algún tipo de control". |
+| Apps o Excel | Excel propio con estructura personalizada. Ofrece enseñarlo borrando los datos numéricos. |
+| Frustración | Necesitaría automatizarlo más: *"vincular de alguna forma la hoja de Excel con los datos que voy introduciendo, o que se pueda cargar con IA o de alguna manera"*. |
+
+**Conclusión:** No es el usuario objetivo. Su problema es de **automatización e integración bancaria** — quiere que los datos entren solos. Kakebo Móvil requiere anotación manual consciente como parte del método, lo que es incompatible con su necesidad. Confirma indirectamente que el usuario de Kakebo Móvil es alguien dispuesto a anotar manualmente como ritual.
+
+---
+
+## Resumen de hallazgos (6 entrevistas)
+
+| Persona | ¿Es el usuario? | Insight clave |
+|---|---|---|
+| Miguel | ❌ | No lleva cuentas, no le importa |
+| Vicente | ✅ | Frustración con sincronización entre dispositivos |
+| Tita Carmen | ✅ parcial | Libreta en papel, abandona. "Ahorrar es imposible" |
+| Nico | ❌ | No siente necesidad, le sobra algo cada mes |
+| Fani | ❌ | Gestiona "de cabeza", sin frustración |
+| Juan de Dios | ❌ | Quiere automatización e integración bancaria, no anotación manual |
 
 ### ¿Qué se confirma?
-- **La mitad de las personas no tienen el problema** — no llevan cuentas y no les importa. El usuario no es "todo el mundo".
-- **La hipótesis de AC7 se confirma parcialmente**: en los hogares donde se lleva control, suele ser un solo miembro quien lo gestiona (Tita Carmen, Vicente).
+- **4 de 6 personas no tienen el problema** — confirma que el usuario no es "todo el mundo".
+- **La hipótesis de AC7 se confirma**: en los hogares donde se lleva control, suele ser un solo miembro quien lo gestiona (Tita Carmen, Vicente, Juan de Dios).
 - **La sincronización entre dispositivos es una frustración real** — Vicente lo confirma con un caso concreto y detallado.
+- **El usuario de Kakebo Móvil es alguien dispuesto a anotar manualmente** — Juan de Dios confirma indirectamente que quien quiere automatización no es el perfil objetivo.
 
 ### ¿Qué se desmiente o matiza?
 - La hipótesis asumía que el problema era "no poder anotar en el momento". Las entrevistas añaden un segundo problema igual de importante: **el abandono del hábito** (Tita Carmen).
@@ -99,6 +135,7 @@ Perfil previsto: persona que lleva el control de gastos en cuartillas de papel d
 ### ¿Qué ha sorprendido?
 - *"Ya tengo la idea de que ahorrar es imposible"* (Tita Carmen) — la desmotivación es una barrera más profunda que la herramienta.
 - Que alguien con un sistema tan rudimentario como una libreta con dos columnas lo mantenga durante años, mientras otros con herramientas más sofisticadas lo abandonan.
+- Que la mayoría de personas sin control de gastos no lo viven como un problema — simplemente no les interesa el control detallado.
 
 ---
 
