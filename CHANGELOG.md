@@ -7,6 +7,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Crear `docs/00-idea/diagnostico.md` con diagnóstico crítico de AC1–AC8, tabla de coherencia entre documentos y los 3 problemas principales ordenados por gravedad
+- Crear `docs/00-idea/entrevistas.md` con guion, transcripción de 4 entrevistas (Miguel, Vicente, Tita Carmen, Nico) y resumen de hallazgos; entrevista 5 pendiente
+- Revisar hipótesis de AC7 tras entrevistas: se añade el abandono del hábito como problema central y se concreta la causa (dos pasos para anotar, pasos adicionales para resúmenes)
+
+### Changed
+
+- Actualizar `docs/00-idea/diagnostico.md`: Problema 1 parcialmente resuelto (competidores identificados), Problema 2 matizado (RF-11 con justificación real tras entrevista Vicente), Problema 3 en progreso (hipótesis revisada)
+
 - Añadir transcripciones en Markdown de **AC1** (`entregas/AC1/AC1.md`), **AC2** (`entregas/AC2/AC2.md`), **AC3** (`entregas/AC3/AC3.md`) y **AC4** (`entregas/AC4/AC4.md`) a partir de los `.docx` originales, con formato coherente: título `# ACn – …`, fecha en cursiva, secciones numeradas y tablas donde aplica
 - Convertir transcripciones de **AC6** (`entregas/AC6/AC6.md`) y **AC7** (`entregas/AC7/AC7.md`) de `.txt` a `.md` con el mismo formato unificado que el resto de entregas
 - Añadir transcripción de **AC8** en `entregas/AC8/AC8.md` (requisitos funcionales y no funcionales): 11 RF (RF-01 a RF-11) y 5 RNF (RNF-01 a RNF-05) con origen y priorización MoSCoW; imprescindibles los RF excepto reflexiones; dudas sobre implementar todos los RF
