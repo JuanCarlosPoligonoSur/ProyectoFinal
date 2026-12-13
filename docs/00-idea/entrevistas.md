@@ -1,6 +1,6 @@
 # Entrevistas de problema — Kakebo Móvil
 
-*Realizadas: 2026-12-12*  
+*Realizadas: 2026-12-12 / 2026-12-13*
 *Objetivo: contrastar la hipótesis de AC7 con usuarios reales*
 
 ---
@@ -143,7 +143,23 @@
 
 ---
 
-## Resumen de hallazgos (8 entrevistas)
+## Entrevista 9 — Lourdes *(Meet ups)*
+
+**Perfil:** Mujer, lleva el control sola, usando el calendario de Google como herramienta improvisada.
+
+| Pregunta | Respuesta |
+|---|---|
+| Control de gastos | Solo algunos gastos fijos y gasolina, y no siempre. También gastos al salir. Lo hace a través del calendario de Google. |
+| Gasto no apuntado | No lo apunta en muchas ocasiones. No recuerda nada en especial — quizás algún disgusto. |
+| ¿Solo o en familia? | Sola. |
+| Apps o Excel | Al principio llevaba todos los gastos en Excel. Lo dejó hace años por pereza y por tener más a mano el móvil. Su portátil "va regular". |
+| Frustración | El Excel le frustró por lo mismo que lo dejó (acceso y pereza). Con el método actual, deja gastos sin contabilizar. |
+
+**Conclusión:** Usuario objetivo parcial. Confirma la barrera de **acceso desde el móvil** como causa directa de abandono del Excel (el portátil es incómodo). Usa el calendario de Google como solución improvisada — confirma el patrón de improvisar herramientas inadecuadas (como Nerea con WhatsApp). Su frustración actual es exactamente el problema central: **gastos que se quedan sin anotar**. Perfil individual, sin coordinación familiar.
+
+---
+
+## Resumen de hallazgos (9 entrevistas)
 
 | Persona | ¿Es el usuario? | Insight clave |
 |---|---|---|
@@ -155,35 +171,38 @@
 | Juan de Dios | ❌ | Quiere automatización e integración bancaria, no anotación manual |
 | Papá | ✅ | Libreta en pareja, gasto no anotado ayer por viaje — confirma las 3 hipótesis |
 | Nerea | ✅ | Gastos hormiga, Fintonic se lió con cuentas múltiples, pareja no anotaba |
+| Lourdes | ✅ parcial | Excel abandonado por barrera de acceso (portátil); Google Calendar como workaround; gastos sin anotar |
 
 ### ¿Qué se confirma?
-- **4 de 8 personas no tienen el problema** — confirma que el usuario no es "todo el mundo".
+- **4 de 9 personas no tienen el problema** — confirma que el usuario no es "todo el mundo".
 - **La hipótesis de AC7 se confirma con solidez**: libreta en pareja (Papá), pareja que no anotaba (Nerea, Tita Carmen), gasto olvidado por estar fuera de casa (Papá).
+- **La barrera de acceso desde el móvil es una causa directa de abandono** — Lourdes dejó el Excel porque el portátil es incómodo; confirma que el móvil es el dispositivo natural de registro (RF-05).
 - **La sincronización entre dispositivos es una frustración real y confirmada** — Vicente (fallo técnico), Nerea (pareja no anotaba), Papá (no pudo anotar de viaje).
 - **El usuario de Kakebo Móvil es alguien dispuesto a anotar manualmente** — Nerea confirma que Fintonic (automático) falló por confusión con cuentas múltiples; el enfoque manual es una ventaja, no una limitación.
 - **Los gastos hormiga son un problema concreto** — Nerea: "es día 12 y ya estoy a final de mes". RF-05 (registro inmediato) es la respuesta directa.
+- **La gente improvisa herramientas inadecuadas** — Nerea usa WhatsApp, Lourdes usa Google Calendar. El hueco de mercado existe.
 
 ### ¿Qué se desmiente o matiza?
-- La hipótesis asumía que el problema era "no poder anotar en el momento". Las entrevistas añaden dos problemas adicionales: **el abandono del hábito** (Tita Carmen, Papá: "hay que ser perseverante") y **los gastos hormiga** (Nerea).
-- La sincronización no es solo "varios miembros a la vez" — también es "un mismo usuario en varios dispositivos a lo largo del tiempo" (Vicente) y "poder anotar cuando no estás en casa" (Papá).
+- La hipótesis asumía que el problema era "no poder anotar en el momento". Las entrevistas añaden dos problemas adicionales: **el abandono del hábito** (Tita Carmen, Papá: "hay que ser perseverante"; Lourdes: pereza) y **los gastos hormiga** (Nerea).
+- La sincronización no es solo "varios miembros a la vez" — también es "un mismo usuario en varios dispositivos a lo largo del tiempo" (Vicente) y "poder anotar cuando no estás en casa" (Papá, Lourdes).
 
 ### ¿Qué ha sorprendido?
 - *"Ya tengo la idea de que ahorrar es imposible"* (Tita Carmen) — la desmotivación es una barrera más profunda que la herramienta.
 - Que Fintonic (app con integración bancaria automática) falle precisamente por ser demasiado automática — confirma el nicho del enfoque manual consciente.
 - Que la mayoría de personas sin control de gastos no lo viven como un problema — simplemente no les interesa el control detallado.
-- Nerea usa un **grupo de WhatsApp** como herramienta de control — demuestra que la gente improvisa soluciones cuando no encuentra algo adecuado.
+- Nerea usa un **grupo de WhatsApp** y Lourdes usa el **calendario de Google** — dos personas que improvisan soluciones cuando no encuentran algo adecuado.
 
 ---
 
 ## Hipótesis revisada tras entrevistas
 
-*(actualizada 2026-12-12, con 4 entrevistas)*
+*(actualizada 2026-12-13, con 9 entrevistas)*
 
-> Creo que las familias que quieren controlar sus gastos tienen el problema de abandonar el hábito de anotarlos porque el método exige dos pasos para registrar cada gasto y pasos adicionales para obtener resúmenes. Esto provoca lagunas en el control y, con el tiempo, el abandono definitivo del método.
+> Creo que las personas y familias que quieren controlar sus gastos tienen el problema de abandonar el hábito de anotarlos porque las herramientas disponibles (Excel, libreta, apps automáticas) tienen una barrera de acceso alta o no encajan con su forma de usar el móvil. Esto provoca lagunas en el control y, con el tiempo, el abandono definitivo del método.
 
-**Cambios respecto a la hipótesis original de AC7:**
-- Se añade el **abandono del hábito** como problema central, no solo la imposibilidad de anotar en el momento.
-- La causa se concreta: **dos pasos para anotar + pasos adicionales para obtener resúmenes**, no solo "la libreta está en casa".
-- RF-11 (sincronización) se matiza: no es solo varios miembros a la vez, sino también un mismo usuario en varios dispositivos de forma fiable a lo largo del tiempo.
-
-*Pendiente: entrevista 5. Revisar hipótesis y requisitos cuando esté completa.*
+**Cambios respecto a versiones anteriores:**
+- Se amplía el perfil de usuario: no solo familias, también **personas solas** (Lourdes, Nerea) con el mismo problema.
+- Se añade la **barrera de acceso al dispositivo** (portátil incómodo → abandono del Excel) como causa equivalente a "la libreta está en casa".
+- Se refuerza que la gente **improvisa herramientas inadecuadas** cuando no encuentra algo que encaje — Google Calendar, WhatsApp — lo que confirma que la necesidad existe y no está bien resuelta.
+- Se mantiene el **abandono del hábito** como problema central (Tita Carmen, Papá, Lourdes).
+- RF-11 (sincronización) se mantiene matizado: no solo varios miembros, también un mismo usuario en varios dispositivos a lo largo del tiempo.
