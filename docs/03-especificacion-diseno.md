@@ -75,100 +75,111 @@ Splash / Login
 ![Diagrama E-R](diagramas/img/er.png)
 [Editar en draw.io](diagramas/er.drawio)
 
-> *Pendiente: generar el diagrama draw.io.*
-
 #### Entidades y atributos
 
 **Hogar**
 - id (PK)
-- nombre
+- Nombre
 
 **Usuario**
 - id (PK)
-- email (único)
-- password_hash
-- telefono
-- hogar_id (FK → Hogar)
+- Nombre
+- email
+- Teléfono
+- Password_hash
+
+**UsuarioTieneHogar** *(tabla intermedia — relación M:M)*
+- id_Hogar (PK/FK → Hogar)
+- id_Usuario (PK/FK → Usuario)
 
 **Mes**
 - id (PK)
-- hogar_id (FK → Hogar)
-- anyo
-- mes (1–12)
+- nombre
+- año
 
-**Ingreso**
+**Categoría**
 - id (PK)
-- mes_id (FK → Mes)
-- usuario_id (FK → Usuario)
-- descripcion
-- importe
-- fecha
-
-**GastoFijo**
-- id (PK)
-- mes_id (FK → Mes)
-- descripcion
-- importe
-- categoria (enum: SUPERVIVENCIA, OCIO, CULTURA, EXTRAS)
-- fecha
-
-**Presupuesto**
-- id (PK)
-- mes_id (FK → Mes)
-- categoria (enum: SUPERVIVENCIA, OCIO, CULTURA, EXTRAS)
-- importe
-
-**Objetivo**
-- id (PK)
-- mes_id (FK → Mes, único)
-- objetivo (texto)
-
-**Promesa**
-- id (PK)
-- mes_id (FK → Mes, único)
-- usuario_id (FK → Usuario)
-- promesa (texto)
+- Nombre
 
 **Gasto**
 - id (PK)
-- mes_id (FK → Mes)
-- usuario_id (FK → Usuario)
-- descripcion
-- categoria (enum: SUPERVIVENCIA, OCIO, CULTURA, EXTRAS)
-- importe
+- Descripción
+- Importe
+- fecha
+- id_usuario (FK → Usuario)
+- id_categoria (FK → Categoría)
+- id_mes (FK → Mes)
 
-**Reflexion**
+**GastoFijo**
 - id (PK)
-- mes_id (FK → Mes, único)
-- usuario_id (FK → Usuario)
-- reflexion (texto)
+- importe
+- Descripción
+- id_mes (FK → Mes)
+- id_categoria (FK → Categoría)
+- id_hogar (FK → Hogar)
+
+**Presupuesto**
+- id (PK)
+- importe
+- id_categoria (FK → Categoría)
+- id_mes (FK → Mes)
+- id_hogar (FK → Hogar)
+
+**Ingreso**
+- id (PK)
+- Importe
+- Descripción
+- fecha
+- id_mes (FK → Mes)
+- id_hogar (FK → Hogar)
+
+**Promesa**
+- id (PK)
+- Promesa
+- id_usuario (FK → Usuario)
+- id_mes (FK → Mes)
+
+**Reflexión**
+- id (PK)
+- Reflexion
+- id_usuario (FK → Usuario)
+- id_mes (FK → Mes)
+
+**Objetivo**
+- id (PK)
+- objetivo
+- id_Hogar (FK → Hogar)
+- id_mes (FK → Mes)
 
 #### Relaciones
 
 | Entidad A | Cardinalidad | Entidad B | Descripción |
 |---|---|---|---|
-| Hogar | 1 — N | Usuario | Un hogar tiene uno o varios usuarios |
-| Hogar | 1 — N | Mes | Un hogar tiene un mes por cada mes del año |
-| Mes | 1 — N | Ingreso | Un mes tiene cero o varios ingresos |
-| Usuario | 1 — N | Ingreso | Un usuario registra cero o varios ingresos |
-| Mes | 1 — N | GastoFijo | Un mes tiene cero o varios gastos fijos |
-| Mes | 1 — 4 | Presupuesto | Un mes tiene exactamente 4 presupuestos (uno por categoría) |
-| Mes | 1 — 0..1 | Objetivo | Un mes puede tener cero o un objetivo |
-| Mes | 1 — 0..1 | Promesa | Un mes puede tener cero o una promesa |
-| Usuario | 1 — N | Promesa | Un usuario registra cero o varias promesas |
-| Mes | 1 — N | Gasto | Un mes tiene cero o varios gastos diarios |
-| Usuario | 1 — N | Gasto | Un usuario registra cero o varios gastos |
-| Mes | 1 — 0..1 | Reflexion | Un mes puede tener cero o una reflexión de cierre |
-| Usuario | 1 — N | Reflexion | Un usuario registra cero o varias reflexiones |
+| Hogar | (1,M) — (1,M) | Usuario | Relación M:M resuelta con tabla `UsuarioTieneHogar` |
+| Hogar | (1,1) — (0,M) | Presupuesto | Un hogar tiene cero o varios presupuestos |
+| Hogar | (1,1) — (0,M) | GastoFijo | Un hogar tiene cero o varios gastos fijos |
+| Hogar | (1,1) — (0,M) | Ingreso | Un hogar registra cero o varios ingresos |
+| Hogar | (1,1) — (1,1) | Objetivo | Un hogar tiene exactamente un objetivo |
+| Usuario | (1,1) — (1,M) | Gasto | Un usuario registra uno o varios gastos |
+| Usuario | (1,1) — (1,M) | Reflexión | Un usuario registra una o varias reflexiones |
+| Usuario | (1,M) — (1,M) | Promesa | Relación M:M (un usuario puede hacer varias promesas en varios meses) |
+| Gasto | (1,M) — (1,1) | Categoría | Un gasto pertenece a una categoría |
+| Gasto | (1,M) — (1,1) | Mes | Un gasto pertenece a un mes |
+| GastoFijo | (0,M) — (1,1) | Categoría | Un gasto fijo tiene una categoría |
+| GastoFijo | (0,M) — (1,1) | Mes | Un gasto fijo pertenece a un mes |
+| Presupuesto | (1,M) — (1,1) | Categoría | Un presupuesto se asigna a una categoría |
+| Presupuesto | (0,M) — (1,1) | Mes | Un presupuesto pertenece a un mes |
+| Ingreso | (1,M) — (1,1) | Mes | Un ingreso pertenece a un mes |
+| Promesa | (1,M) — (1,1) | Mes | Una promesa pertenece a un mes |
+| Reflexión | (1,M) — (1,1) | Mes | Una reflexión pertenece a un mes |
+| Objetivo | (1,M) — (1,1) | Mes | Un objetivo pertenece a un mes |
 
 ---
 
 ### 3b.ii. Modelo Relacional
 
-![Modelo relacional](diagramas/img/relacional.png)
-[Editar en draw.io](diagramas/relacional.drawio)
-
-> *Pendiente: generar el diagrama draw.io.*
+![Modelo relacional](diagramas/img/er.png)
+[Editar en draw.io](diagramas/er.drawio) — pestaña "Modelo Relacional"
 
 ```sql
 -- Hogar
@@ -180,104 +191,104 @@ CREATE TABLE hogar (
 -- Usuario
 CREATE TABLE usuario (
     id             SERIAL PRIMARY KEY,
+    nombre         VARCHAR(100) NOT NULL,
     email          VARCHAR(255) NOT NULL UNIQUE,
-    password_hash  VARCHAR(255) NOT NULL,
     telefono       VARCHAR(20),
-    hogar_id       INTEGER NOT NULL REFERENCES hogar(id)
+    password_hash  VARCHAR(255) NOT NULL
+);
+
+-- Tabla intermedia M:M Hogar ↔ Usuario
+CREATE TABLE usuario_tiene_hogar (
+    id_hogar   INTEGER NOT NULL REFERENCES hogar(id) ON DELETE CASCADE,
+    id_usuario INTEGER NOT NULL REFERENCES usuario(id) ON DELETE CASCADE,
+    PRIMARY KEY (id_hogar, id_usuario)
+);
+
+-- Categoría
+CREATE TABLE categoria (
+    id     SERIAL PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL UNIQUE
 );
 
 -- Mes
 CREATE TABLE mes (
-    id       SERIAL PRIMARY KEY,
-    hogar_id INTEGER NOT NULL REFERENCES hogar(id),
-    anyo     SMALLINT NOT NULL,
-    mes      SMALLINT NOT NULL CHECK (mes BETWEEN 1 AND 12),
-    UNIQUE (hogar_id, anyo, mes)
-);
-
--- Categoría (enum)
-CREATE TYPE categoria_enum AS ENUM (
-    'SUPERVIVENCIA', 'OCIO', 'CULTURA', 'EXTRAS'
+    id     SERIAL PRIMARY KEY,
+    nombre VARCHAR(20) NOT NULL,
+    anyo   SMALLINT    NOT NULL
 );
 
 -- Ingreso
 CREATE TABLE ingreso (
     id          SERIAL PRIMARY KEY,
-    mes_id      INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
-    usuario_id  INTEGER NOT NULL REFERENCES usuario(id),
-    descripcion VARCHAR(200),
     importe     NUMERIC(10,2) NOT NULL,
-    fecha       DATE NOT NULL DEFAULT CURRENT_DATE
+    descripcion VARCHAR(200),
+    fecha       DATE NOT NULL DEFAULT CURRENT_DATE,
+    id_mes      INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
+    id_hogar    INTEGER NOT NULL REFERENCES hogar(id)
 );
 
 -- Gasto fijo
 CREATE TABLE gasto_fijo (
-    id          SERIAL PRIMARY KEY,
-    mes_id      INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
-    descripcion VARCHAR(200) NOT NULL,
-    importe     NUMERIC(10,2) NOT NULL,
-    categoria   categoria_enum NOT NULL,
-    fecha       DATE NOT NULL DEFAULT CURRENT_DATE
+    id           SERIAL PRIMARY KEY,
+    importe      NUMERIC(10,2) NOT NULL,
+    descripcion  VARCHAR(200),
+    id_mes       INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
+    id_categoria INTEGER NOT NULL REFERENCES categoria(id),
+    id_hogar     INTEGER NOT NULL REFERENCES hogar(id)
 );
 
 -- Presupuesto por categoría
 CREATE TABLE presupuesto (
-    id        SERIAL PRIMARY KEY,
-    mes_id    INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
-    categoria categoria_enum NOT NULL,
-    importe   NUMERIC(10,2) NOT NULL,
-    UNIQUE (mes_id, categoria)
+    id           SERIAL PRIMARY KEY,
+    importe      NUMERIC(10,2) NOT NULL,
+    id_categoria INTEGER NOT NULL REFERENCES categoria(id),
+    id_mes       INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
+    id_hogar     INTEGER NOT NULL REFERENCES hogar(id),
+    UNIQUE (id_mes, id_categoria, id_hogar)
 );
 
--- Objetivo del mes
+-- Objetivo
 CREATE TABLE objetivo (
     id       SERIAL PRIMARY KEY,
-    mes_id   INTEGER NOT NULL UNIQUE REFERENCES mes(id) ON DELETE CASCADE,
-    objetivo TEXT NOT NULL
+    objetivo TEXT NOT NULL,
+    id_hogar INTEGER NOT NULL REFERENCES hogar(id),
+    id_mes   INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE
 );
 
--- Promesa del mes
+-- Promesa
 CREATE TABLE promesa (
     id         SERIAL PRIMARY KEY,
-    mes_id     INTEGER NOT NULL UNIQUE REFERENCES mes(id) ON DELETE CASCADE,
-    usuario_id INTEGER NOT NULL REFERENCES usuario(id),
-    promesa    TEXT NOT NULL
+    promesa    TEXT NOT NULL,
+    id_usuario INTEGER NOT NULL REFERENCES usuario(id),
+    id_mes     INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE
+);
+
+-- Reflexión
+CREATE TABLE reflexion (
+    id         SERIAL PRIMARY KEY,
+    reflexion  TEXT NOT NULL,
+    id_usuario INTEGER NOT NULL REFERENCES usuario(id),
+    id_mes     INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE
 );
 
 -- Gasto diario
 CREATE TABLE gasto (
-    id          SERIAL PRIMARY KEY,
-    mes_id      INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
-    usuario_id  INTEGER NOT NULL REFERENCES usuario(id),
-    descripcion VARCHAR(200),
-    categoria   categoria_enum NOT NULL,
-    importe     NUMERIC(10,2) NOT NULL
-);
-
--- Reflexión de fin de mes
-CREATE TABLE reflexion (
-    id         SERIAL PRIMARY KEY,
-    mes_id     INTEGER NOT NULL UNIQUE REFERENCES mes(id) ON DELETE CASCADE,
-    usuario_id INTEGER NOT NULL REFERENCES usuario(id),
-    reflexion  TEXT NOT NULL
-);
-
--- Token de restablecimiento de contraseña (RF-13)
-CREATE TABLE token_recuperacion (
-    id          SERIAL PRIMARY KEY,
-    usuario_id  INTEGER NOT NULL REFERENCES usuario(id) ON DELETE CASCADE,
-    token       VARCHAR(255) NOT NULL UNIQUE,
-    caduca_en   TIMESTAMP NOT NULL,
-    usado       BOOLEAN NOT NULL DEFAULT FALSE
+    id           SERIAL PRIMARY KEY,
+    descripcion  VARCHAR(200),
+    importe      NUMERIC(10,2) NOT NULL,
+    fecha        DATE NOT NULL DEFAULT CURRENT_DATE,
+    id_usuario   INTEGER NOT NULL REFERENCES usuario(id),
+    id_categoria INTEGER NOT NULL REFERENCES categoria(id),
+    id_mes       INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE
 );
 ```
 
 #### Notas de diseño
 
-- El modelo está en **3FN**: no hay dependencias transitivas ni parciales.
-- `categoria_enum` evita valores inválidos y hace innecesaria una tabla de categorías (ADR-0001).
-- La restricción `UNIQUE (hogar_id, anyo, mes)` en `mes` garantiza que no haya dos meses duplicados para el mismo hogar.
-- `ON DELETE CASCADE` en las tablas dependientes de `mes` asegura integridad referencial al borrar un mes.
-- Los importes se almacenan como `NUMERIC(10,2)` para evitar errores de redondeo con decimales.
-- Los totales (gasto mensual, ahorro conseguido) se calculan mediante consultas, no se almacenan — evita inconsistencias.
-- `Ingreso` es una entidad propia separada de `Gasto`: semánticamente distintos y con roles diferentes en el flujo Kakebo.
+- La relación **Hogar ↔ Usuario es M:M**, resuelta con la tabla `usuario_tiene_hogar`. Un usuario puede pertenecer a varios hogares (p.ej. familia + pareja) y un hogar tiene varios usuarios.
+- **Categoría** es ahora una tabla propia, lo que permite añadir categorías dinámicamente sin modificar el esquema.
+- **Ingreso** y **GastoFijo** se asocian al **Hogar** directamente (no al usuario), ya que son recursos del hogar compartido.
+- **Presupuesto** incluye `id_hogar` para facilitar las consultas de presupuesto por hogar sin necesidad de joins adicionales.
+- **Objetivo** tiene `id_hogar` e `id_mes`: cada hogar puede tener un objetivo distinto por mes.
+- Los importes se almacenan como `NUMERIC(10,2)` para evitar errores de redondeo.
+- Los totales (gasto mensual, ahorro) se calculan mediante consultas, no se almacenan.

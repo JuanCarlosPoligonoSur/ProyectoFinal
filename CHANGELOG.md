@@ -24,6 +24,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Reemplazar diagrama ER en `docs/diagramas/er.drawio` por versión completa en notación Chen clásica (rectángulos, rombos, óvalos PK/atributo) con 11 entidades, 18 relaciones y cardinalidades (x,y) extraídas del diagrama original en papel
+- Añadir segunda página «Modelo Relacional» en `docs/diagramas/er.drawio` con 12 tablas (texto horizontal, color uniforme) y flechas FK→PK entre todas las claves foráneas y sus tablas de referencia
+- Actualizar `docs/03-especificacion-diseno.md` sección 3b para alinear con el modelo relacional corregido: relación Hogar↔Usuario pasa a M:M con tabla `usuario_tiene_hogar`; `Categoría` pasa a ser tabla propia (antes enum); `Ingreso` y `GastoFijo` se asocian al Hogar directamente; `Presupuesto` y `Objetivo` incluyen FK a Hogar; `Gasto` añade campo `fecha`; SQL y notas de diseño actualizados en consecuencia
 - Revisar modelo de datos completo en `docs/diagramas/er.drawio` y `docs/03-especificacion-diseno.md`: añadir entidad `Ingreso` (id, importe, descripcion, fecha, FK mes_id, FK usuario_id); añadir `telefono` a `Usuario`; eliminar `nombre`, `creado_en` e `ingresos_totales` sobrantes; añadir `categoria` y `fecha` a `GastoFijo`; renombrar `PresupuestoCategoria` → `Presupuesto` e `importe_limite` → `importe`; cambiar `ObjetivoMes.importe_objetivo` por `objetivo (texto)`; añadir `promesa (texto)` y `FK usuario_id` a `Promesa`; añadir `reflexion (texto)` y `FK usuario_id` a `Reflexion`; actualizar diagrama conceptual con rombos «hace» para Promesa, Reflexión e Ingreso
 - Actualizar `docs/00-idea/diagnostico.md`: Problema 1 parcialmente resuelto (competidores identificados), Problema 2 matizado (RF-11 con justificación real tras entrevista Vicente), Problema 3 en progreso (hipótesis revisada)
 
