@@ -24,6 +24,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Revisar modelo de datos completo en `docs/diagramas/er.drawio` y `docs/03-especificacion-diseno.md`: añadir entidad `Ingreso` (id, importe, descripcion, fecha, FK mes_id, FK usuario_id); añadir `telefono` a `Usuario`; eliminar `nombre`, `creado_en` e `ingresos_totales` sobrantes; añadir `categoria` y `fecha` a `GastoFijo`; renombrar `PresupuestoCategoria` → `Presupuesto` e `importe_limite` → `importe`; cambiar `ObjetivoMes.importe_objetivo` por `objetivo (texto)`; añadir `promesa (texto)` y `FK usuario_id` a `Promesa`; añadir `reflexion (texto)` y `FK usuario_id` a `Reflexion`; actualizar diagrama conceptual con rombos «hace» para Promesa, Reflexión e Ingreso
 - Actualizar `docs/00-idea/diagnostico.md`: Problema 1 parcialmente resuelto (competidores identificados), Problema 2 matizado (RF-11 con justificación real tras entrevista Vicente), Problema 3 en progreso (hipótesis revisada)
 
 - Añadir transcripciones en Markdown de **AC1** (`entregas/AC1/AC1.md`), **AC2** (`entregas/AC2/AC2.md`), **AC3** (`entregas/AC3/AC3.md`) y **AC4** (`entregas/AC4/AC4.md`) a partir de los `.docx` originales, con formato coherente: título `# ACn – …`, fecha en cursiva, secciones numeradas y tablas donde aplica

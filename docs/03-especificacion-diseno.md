@@ -87,54 +87,61 @@ Splash / Login
 - id (PK)
 - email (único)
 - password_hash
-- nombre
+- telefono
 - hogar_id (FK → Hogar)
-- creado_en
 
 **Mes**
 - id (PK)
 - hogar_id (FK → Hogar)
 - anyo
 - mes (1–12)
-- ingresos_totales
-- creado_en
+
+**Ingreso**
+- id (PK)
+- mes_id (FK → Mes)
+- usuario_id (FK → Usuario)
+- descripcion
+- importe
+- fecha
 
 **GastoFijo**
 - id (PK)
 - mes_id (FK → Mes)
 - descripcion
 - importe
+- categoria (enum: SUPERVIVENCIA, OCIO, CULTURA, EXTRAS)
+- fecha
 
-**PresupuestoCategoria**
+**Presupuesto**
 - id (PK)
 - mes_id (FK → Mes)
 - categoria (enum: SUPERVIVENCIA, OCIO, CULTURA, EXTRAS)
-- importe_limite
+- importe
 
-**ObjetivoMes**
+**Objetivo**
 - id (PK)
-- mes_id (FK → Mes)
-- importe_objetivo
+- mes_id (FK → Mes, único)
+- objetivo (texto)
 
-**PromesaMes**
+**Promesa**
 - id (PK)
-- mes_id (FK → Mes)
-- texto
+- mes_id (FK → Mes, único)
+- usuario_id (FK → Usuario)
+- promesa (texto)
 
 **Gasto**
 - id (PK)
 - mes_id (FK → Mes)
 - usuario_id (FK → Usuario)
+- descripcion
 - categoria (enum: SUPERVIVENCIA, OCIO, CULTURA, EXTRAS)
 - importe
-- descripcion (opcional)
-- fecha
 
 **Reflexion**
 - id (PK)
 - mes_id (FK → Mes, único)
-- texto
-- creado_en
+- usuario_id (FK → Usuario)
+- reflexion (texto)
 
 #### Relaciones
 
@@ -142,13 +149,17 @@ Splash / Login
 |---|---|---|---|
 | Hogar | 1 — N | Usuario | Un hogar tiene uno o varios usuarios |
 | Hogar | 1 — N | Mes | Un hogar tiene un mes por cada mes del año |
+| Mes | 1 — N | Ingreso | Un mes tiene cero o varios ingresos |
+| Usuario | 1 — N | Ingreso | Un usuario registra cero o varios ingresos |
 | Mes | 1 — N | GastoFijo | Un mes tiene cero o varios gastos fijos |
-| Mes | 1 — 4 | PresupuestoCategoria | Un mes tiene exactamente 4 presupuestos (uno por categoría) |
-| Mes | 1 — 0..1 | ObjetivoMes | Un mes puede tener cero o un objetivo de ahorro |
-| Mes | 1 — 0..1 | PromesaMes | Un mes puede tener cero o una promesa |
+| Mes | 1 — 4 | Presupuesto | Un mes tiene exactamente 4 presupuestos (uno por categoría) |
+| Mes | 1 — 0..1 | Objetivo | Un mes puede tener cero o un objetivo |
+| Mes | 1 — 0..1 | Promesa | Un mes puede tener cero o una promesa |
+| Usuario | 1 — N | Promesa | Un usuario registra cero o varias promesas |
 | Mes | 1 — N | Gasto | Un mes tiene cero o varios gastos diarios |
 | Usuario | 1 — N | Gasto | Un usuario registra cero o varios gastos |
 | Mes | 1 — 0..1 | Reflexion | Un mes puede tener cero o una reflexión de cierre |
+| Usuario | 1 — N | Reflexion | Un usuario registra cero o varias reflexiones |
 
 ---
 
@@ -162,8 +173,8 @@ Splash / Login
 ```sql
 -- Hogar
 CREATE TABLE hogar (
-    id          SERIAL PRIMARY KEY,
-    nombre      VARCHAR(100) NOT NULL
+    id      SERIAL PRIMARY KEY,
+    nombre  VARCHAR(100) NOT NULL
 );
 
 -- Usuario
@@ -171,28 +182,17 @@ CREATE TABLE usuario (
     id             SERIAL PRIMARY KEY,
     email          VARCHAR(255) NOT NULL UNIQUE,
     password_hash  VARCHAR(255) NOT NULL,
-    nombre         VARCHAR(100) NOT NULL,
-    hogar_id       INTEGER NOT NULL REFERENCES hogar(id),
-    creado_en      TIMESTAMP NOT NULL DEFAULT NOW()
+    telefono       VARCHAR(20),
+    hogar_id       INTEGER NOT NULL REFERENCES hogar(id)
 );
 
 -- Mes
 CREATE TABLE mes (
-    id               SERIAL PRIMARY KEY,
-    hogar_id         INTEGER NOT NULL REFERENCES hogar(id),
-    anyo             SMALLINT NOT NULL,
-    mes              SMALLINT NOT NULL CHECK (mes BETWEEN 1 AND 12),
-    ingresos_totales NUMERIC(10,2) NOT NULL DEFAULT 0,
-    creado_en        TIMESTAMP NOT NULL DEFAULT NOW(),
+    id       SERIAL PRIMARY KEY,
+    hogar_id INTEGER NOT NULL REFERENCES hogar(id),
+    anyo     SMALLINT NOT NULL,
+    mes      SMALLINT NOT NULL CHECK (mes BETWEEN 1 AND 12),
     UNIQUE (hogar_id, anyo, mes)
-);
-
--- Gasto fijo
-CREATE TABLE gasto_fijo (
-    id          SERIAL PRIMARY KEY,
-    mes_id      INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
-    descripcion VARCHAR(200) NOT NULL,
-    importe     NUMERIC(10,2) NOT NULL
 );
 
 -- Categoría (enum)
@@ -200,27 +200,48 @@ CREATE TYPE categoria_enum AS ENUM (
     'SUPERVIVENCIA', 'OCIO', 'CULTURA', 'EXTRAS'
 );
 
+-- Ingreso
+CREATE TABLE ingreso (
+    id          SERIAL PRIMARY KEY,
+    mes_id      INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
+    usuario_id  INTEGER NOT NULL REFERENCES usuario(id),
+    descripcion VARCHAR(200),
+    importe     NUMERIC(10,2) NOT NULL,
+    fecha       DATE NOT NULL DEFAULT CURRENT_DATE
+);
+
+-- Gasto fijo
+CREATE TABLE gasto_fijo (
+    id          SERIAL PRIMARY KEY,
+    mes_id      INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
+    descripcion VARCHAR(200) NOT NULL,
+    importe     NUMERIC(10,2) NOT NULL,
+    categoria   categoria_enum NOT NULL,
+    fecha       DATE NOT NULL DEFAULT CURRENT_DATE
+);
+
 -- Presupuesto por categoría
-CREATE TABLE presupuesto_categoria (
-    id             SERIAL PRIMARY KEY,
-    mes_id         INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
-    categoria      categoria_enum NOT NULL,
-    importe_limite NUMERIC(10,2) NOT NULL,
+CREATE TABLE presupuesto (
+    id        SERIAL PRIMARY KEY,
+    mes_id    INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
+    categoria categoria_enum NOT NULL,
+    importe   NUMERIC(10,2) NOT NULL,
     UNIQUE (mes_id, categoria)
 );
 
--- Objetivo de ahorro del mes
-CREATE TABLE objetivo_mes (
-    id               SERIAL PRIMARY KEY,
-    mes_id           INTEGER NOT NULL UNIQUE REFERENCES mes(id) ON DELETE CASCADE,
-    importe_objetivo NUMERIC(10,2) NOT NULL
+-- Objetivo del mes
+CREATE TABLE objetivo (
+    id       SERIAL PRIMARY KEY,
+    mes_id   INTEGER NOT NULL UNIQUE REFERENCES mes(id) ON DELETE CASCADE,
+    objetivo TEXT NOT NULL
 );
 
 -- Promesa del mes
-CREATE TABLE promesa_mes (
-    id      SERIAL PRIMARY KEY,
-    mes_id  INTEGER NOT NULL UNIQUE REFERENCES mes(id) ON DELETE CASCADE,
-    texto   TEXT NOT NULL
+CREATE TABLE promesa (
+    id         SERIAL PRIMARY KEY,
+    mes_id     INTEGER NOT NULL UNIQUE REFERENCES mes(id) ON DELETE CASCADE,
+    usuario_id INTEGER NOT NULL REFERENCES usuario(id),
+    promesa    TEXT NOT NULL
 );
 
 -- Gasto diario
@@ -228,18 +249,17 @@ CREATE TABLE gasto (
     id          SERIAL PRIMARY KEY,
     mes_id      INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
     usuario_id  INTEGER NOT NULL REFERENCES usuario(id),
-    categoria   categoria_enum NOT NULL,
-    importe     NUMERIC(10,2) NOT NULL,
     descripcion VARCHAR(200),
-    fecha       DATE NOT NULL DEFAULT CURRENT_DATE
+    categoria   categoria_enum NOT NULL,
+    importe     NUMERIC(10,2) NOT NULL
 );
 
 -- Reflexión de fin de mes
 CREATE TABLE reflexion (
     id         SERIAL PRIMARY KEY,
     mes_id     INTEGER NOT NULL UNIQUE REFERENCES mes(id) ON DELETE CASCADE,
-    texto      TEXT NOT NULL,
-    creado_en  TIMESTAMP NOT NULL DEFAULT NOW()
+    usuario_id INTEGER NOT NULL REFERENCES usuario(id),
+    reflexion  TEXT NOT NULL
 );
 
 -- Token de restablecimiento de contraseña (RF-13)
@@ -260,3 +280,4 @@ CREATE TABLE token_recuperacion (
 - `ON DELETE CASCADE` en las tablas dependientes de `mes` asegura integridad referencial al borrar un mes.
 - Los importes se almacenan como `NUMERIC(10,2)` para evitar errores de redondeo con decimales.
 - Los totales (gasto mensual, ahorro conseguido) se calculan mediante consultas, no se almacenan — evita inconsistencias.
+- `Ingreso` es una entidad propia separada de `Gasto`: semánticamente distintos y con roles diferentes en el flujo Kakebo.
