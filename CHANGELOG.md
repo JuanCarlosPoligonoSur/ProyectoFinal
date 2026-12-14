@@ -25,6 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Añadir tabla `Presupuesto` en la página «Modelo Relacional» de `docs/diagramas/er.drawio` (estaba ausente del diagrama aunque ya estaba definida en `docs/03-especificacion-diseno.md`); actualizar `docs/diagramas/img/Modelo Relacional.png` con la nueva exportación
 - Reemplazar diagrama ER en `docs/diagramas/er.drawio` por versión completa en notación Chen clásica (rectángulos, rombos, óvalos PK/atributo) con 11 entidades, 18 relaciones y cardinalidades (x,y) extraídas del diagrama original en papel
 - Añadir segunda página «Modelo Relacional» en `docs/diagramas/er.drawio` con 12 tablas (texto horizontal, color uniforme) y flechas FK→PK entre todas las claves foráneas y sus tablas de referencia
 - Actualizar `docs/03-especificacion-diseno.md` sección 3b para alinear con el modelo relacional corregido: relación Hogar↔Usuario pasa a M:M con tabla `usuario_tiene_hogar`; `Categoría` pasa a ser tabla propia (antes enum); `Ingreso` y `GastoFijo` se asocian al Hogar directamente; `Presupuesto` y `Objetivo` incluyen FK a Hogar; `Gasto` añade campo `fecha`; SQL y notas de diseño actualizados en consecuencia
