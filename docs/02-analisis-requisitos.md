@@ -144,7 +144,7 @@ Los requisitos no funcionales definen las restricciones de calidad del sistema. 
 
 | Campo | Descripción |
 |---|---|
-| **Actor principal** | Usuario registrado |
+| **Actor principal** | Usuario no registrado |
 | **RF cubiertos** | RF-13 |
 | **Precondiciones** | El usuario tiene una cuenta registrada y hay conexión a internet. |
 | **Flujo principal** | 1. El usuario pulsa "¿Olvidaste tu contraseña?" en la pantalla de login. 2. Introduce su correo electrónico. 3. La app envía un email con un enlace de restablecimiento. 4. El usuario abre el enlace y establece una nueva contraseña. 5. La app confirma el cambio e inicia sesión. |

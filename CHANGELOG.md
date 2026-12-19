@@ -25,7 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
- - Actualizar `docs/02-analisis-requisitos.md` tabla de actores: añadir `Usuario no registrado` (interactúa con CU-00 y CU-06), alineando con el diagrama `casos-uso.drawio`
+- Actualizar `docs/02-analisis-requisitos.md` tabla de actores: añadir `Usuario no registrado` (interactúa con CU-00 y CU-06), alineando con el diagrama `casos-uso.drawio`; corregir actor principal de CU-06 de `Usuario registrado` a `Usuario no registrado`
 - Actualizar `docs/02-analisis-requisitos.md` CU-01: el paso de gastos fijos ahora refleja que se generan desde las plantillas del hogar (`PlantillaGastoFijo`); añadir paso de Promesas al flujo principal
 - Actualizar `docs/02-analisis-requisitos.md` CU-04: sustituir "cuatro preguntas del método Kakebo" por texto libre con resumen automático del mes, alineando el flujo con el campo `reflexion TEXT` del modelo
 - Actualizar modelo de datos en `docs/03-especificacion-diseno.md` y diagramas: renombrar `GastoFijo` → `PlantillaGastoFijo` (elimina `id_mes` e `id_categoria`); añadir `tipo` y `FK id_plantilla` a `Gasto`; cambiar relación `Hogar ↔ Usuario` de M:M (tabla `usuario_tiene_hogar`) a 1:M (FK `id_hogar` en `Usuario`); eliminar `FK id_usuario` de `Ingreso`; actualizar tabla de relaciones y notas de diseño en consecuencia
