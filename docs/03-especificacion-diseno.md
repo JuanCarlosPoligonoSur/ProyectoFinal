@@ -87,10 +87,7 @@ Splash / Login
 - email
 - Teléfono
 - Password_hash
-
-**UsuarioTieneHogar** *(tabla intermedia — relación M:M)*
-- id_Hogar (PK/FK → Hogar)
-- id_Usuario (PK/FK → Usuario)
+- id_hogar (FK → Hogar)
 
 **Mes**
 - id (PK)
@@ -106,16 +103,16 @@ Splash / Login
 - Descripción
 - Importe
 - fecha
+- tipo
 - id_usuario (FK → Usuario)
+- id_plantilla (FK → PlantillaGastoFijo)
 - id_categoria (FK → Categoría)
 - id_mes (FK → Mes)
 
-**GastoFijo**
+**PlantillaGastoFijo**
 - id (PK)
 - importe
 - Descripción
-- id_mes (FK → Mes)
-- id_categoria (FK → Categoría)
 - id_hogar (FK → Hogar)
 
 **Presupuesto**
@@ -132,6 +129,7 @@ Splash / Login
 - fecha
 - id_mes (FK → Mes)
 - id_hogar (FK → Hogar)
+
 
 **Promesa**
 - id (PK)
@@ -155,18 +153,17 @@ Splash / Login
 
 | Entidad A | Cardinalidad | Entidad B | Descripción |
 |---|---|---|---|
-| Hogar | (1,M) — (1,M) | Usuario | Relación M:M resuelta con tabla `UsuarioTieneHogar` |
+| Hogar | (1,1) — (1,M) | Usuario | Un usuario pertenece a un hogar (FK en Usuario) |
 | Hogar | (1,1) — (0,M) | Presupuesto | Un hogar tiene cero o varios presupuestos |
-| Hogar | (1,1) — (0,M) | GastoFijo | Un hogar tiene cero o varios gastos fijos |
+| Hogar | (1,1) — (0,M) | PlantillaGastoFijo | Un hogar tiene cero o varias plantillas de gasto fijo |
 | Hogar | (1,1) — (0,M) | Ingreso | Un hogar registra cero o varios ingresos |
-| Hogar | (1,1) — (1,1) | Objetivo | Un hogar tiene exactamente un objetivo |
+| Hogar | (1,1) — (1,M) | Objetivo | Un hogar tiene uno o varios objetivos |
 | Usuario | (1,1) — (1,M) | Gasto | Un usuario registra uno o varios gastos |
 | Usuario | (1,1) — (1,M) | Reflexión | Un usuario registra una o varias reflexiones |
-| Usuario | (1,M) — (1,M) | Promesa | Relación M:M (un usuario puede hacer varias promesas en varios meses) |
+| Usuario | (1,1) — (1,M) | Promesa | Un usuario hace una o varias promesas |
+| PlantillaGastoFijo | (1,1) — (0,M) | Gasto | Una plantilla puede generar cero o varios gastos |
 | Gasto | (1,M) — (1,1) | Categoría | Un gasto pertenece a una categoría |
 | Gasto | (1,M) — (1,1) | Mes | Un gasto pertenece a un mes |
-| GastoFijo | (0,M) — (1,1) | Categoría | Un gasto fijo tiene una categoría |
-| GastoFijo | (0,M) — (1,1) | Mes | Un gasto fijo pertenece a un mes |
 | Presupuesto | (1,M) — (1,1) | Categoría | Un presupuesto se asigna a una categoría |
 | Presupuesto | (0,M) — (1,1) | Mes | Un presupuesto pertenece a un mes |
 | Ingreso | (1,M) — (1,1) | Mes | Un ingreso pertenece a un mes |
@@ -194,14 +191,8 @@ CREATE TABLE usuario (
     nombre         VARCHAR(100) NOT NULL,
     email          VARCHAR(255) NOT NULL UNIQUE,
     telefono       VARCHAR(20),
-    password_hash  VARCHAR(255) NOT NULL
-);
-
--- Tabla intermedia M:M Hogar ↔ Usuario
-CREATE TABLE usuario_tiene_hogar (
-    id_hogar   INTEGER NOT NULL REFERENCES hogar(id) ON DELETE CASCADE,
-    id_usuario INTEGER NOT NULL REFERENCES usuario(id) ON DELETE CASCADE,
-    PRIMARY KEY (id_hogar, id_usuario)
+    password_hash  VARCHAR(255) NOT NULL,
+    id_hogar       INTEGER NOT NULL REFERENCES hogar(id)
 );
 
 -- Categoría
@@ -227,14 +218,12 @@ CREATE TABLE ingreso (
     id_hogar    INTEGER NOT NULL REFERENCES hogar(id)
 );
 
--- Gasto fijo
-CREATE TABLE gasto_fijo (
-    id           SERIAL PRIMARY KEY,
-    importe      NUMERIC(10,2) NOT NULL,
-    descripcion  VARCHAR(200),
-    id_mes       INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE,
-    id_categoria INTEGER NOT NULL REFERENCES categoria(id),
-    id_hogar     INTEGER NOT NULL REFERENCES hogar(id)
+-- Plantilla de gasto fijo
+CREATE TABLE plantilla_gasto_fijo (
+    id          SERIAL PRIMARY KEY,
+    importe     NUMERIC(10,2) NOT NULL,
+    descripcion VARCHAR(200),
+    id_hogar    INTEGER NOT NULL REFERENCES hogar(id)
 );
 
 -- Presupuesto por categoría
@@ -277,7 +266,9 @@ CREATE TABLE gasto (
     descripcion  VARCHAR(200),
     importe      NUMERIC(10,2) NOT NULL,
     fecha        DATE NOT NULL DEFAULT CURRENT_DATE,
+    tipo         VARCHAR(50),
     id_usuario   INTEGER NOT NULL REFERENCES usuario(id),
+    id_plantilla INTEGER REFERENCES plantilla_gasto_fijo(id),
     id_categoria INTEGER NOT NULL REFERENCES categoria(id),
     id_mes       INTEGER NOT NULL REFERENCES mes(id) ON DELETE CASCADE
 );
@@ -285,9 +276,10 @@ CREATE TABLE gasto (
 
 #### Notas de diseño
 
-- La relación **Hogar ↔ Usuario es M:M**, resuelta con la tabla `usuario_tiene_hogar`. Un usuario puede pertenecer a varios hogares (p.ej. familia + pareja) y un hogar tiene varios usuarios.
-- **Categoría** es ahora una tabla propia, lo que permite añadir categorías dinámicamente sin modificar el esquema.
-- **Ingreso** y **GastoFijo** se asocian al **Hogar** directamente (no al usuario), ya que son recursos del hogar compartido.
+- La relación **Hogar ↔ Usuario es 1:M**, resuelta con FK `id_hogar` en la tabla `usuario`. Un usuario pertenece a un único hogar.
+- **Categoría** es una tabla propia, lo que permite añadir categorías dinámicamente sin modificar el esquema.
+- **Ingreso** se asocia al **Hogar** directamente (no al usuario), ya que es un recurso del hogar compartido.
+- **PlantillaGastoFijo** pertenece al Hogar y puede generar gastos mediante `id_plantilla` en `gasto`. El campo `tipo` en `gasto` permite distinguir gastos puntuales de gastos generados desde plantilla.
 - **Presupuesto** incluye `id_hogar` para facilitar las consultas de presupuesto por hogar sin necesidad de joins adicionales.
 - **Objetivo** tiene `id_hogar` e `id_mes`: cada hogar puede tener un objetivo distinto por mes.
 - Los importes se almacenan como `NUMERIC(10,2)` para evitar errores de redondeo.

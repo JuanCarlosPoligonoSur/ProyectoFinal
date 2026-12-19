@@ -25,6 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Actualizar modelo de datos en `docs/03-especificacion-diseno.md` y diagramas: renombrar `GastoFijo` → `PlantillaGastoFijo` (elimina `id_mes` e `id_categoria`); añadir `tipo` y `FK id_plantilla` a `Gasto`; cambiar relación `Hogar ↔ Usuario` de M:M (tabla `usuario_tiene_hogar`) a 1:M (FK `id_hogar` en `Usuario`); eliminar `FK id_usuario` de `Ingreso`; actualizar tabla de relaciones y notas de diseño en consecuencia
 - Añadir tabla `Presupuesto` en la página «Modelo Relacional» de `docs/diagramas/er.drawio` (estaba ausente del diagrama aunque ya estaba definida en `docs/03-especificacion-diseno.md`); actualizar `docs/diagramas/img/Modelo Relacional.png` con la nueva exportación
 - Reemplazar diagrama ER en `docs/diagramas/er.drawio` por versión completa en notación Chen clásica (rectángulos, rombos, óvalos PK/atributo) con 11 entidades, 18 relaciones y cardinalidades (x,y) extraídas del diagrama original en papel
 - Añadir segunda página «Modelo Relacional» en `docs/diagramas/er.drawio` con 12 tablas (texto horizontal, color uniforme) y flechas FK→PK entre todas las claves foráneas y sus tablas de referencia
