@@ -25,6 +25,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Actualizar `docs/02-analisis-requisitos.md` CU-01: el paso de gastos fijos ahora refleja que se generan desde las plantillas del hogar (`PlantillaGastoFijo`); añadir paso de Promesas al flujo principal
+- Actualizar `docs/02-analisis-requisitos.md` CU-04: sustituir "cuatro preguntas del método Kakebo" por texto libre con resumen automático del mes, alineando el flujo con el campo `reflexion TEXT` del modelo
 - Actualizar modelo de datos en `docs/03-especificacion-diseno.md` y diagramas: renombrar `GastoFijo` → `PlantillaGastoFijo` (elimina `id_mes` e `id_categoria`); añadir `tipo` y `FK id_plantilla` a `Gasto`; cambiar relación `Hogar ↔ Usuario` de M:M (tabla `usuario_tiene_hogar`) a 1:M (FK `id_hogar` en `Usuario`); eliminar `FK id_usuario` de `Ingreso`; actualizar tabla de relaciones y notas de diseño en consecuencia
 - Añadir tabla `Presupuesto` en la página «Modelo Relacional» de `docs/diagramas/er.drawio` (estaba ausente del diagrama aunque ya estaba definida en `docs/03-especificacion-diseno.md`); actualizar `docs/diagramas/img/Modelo Relacional.png` con la nueva exportación
 - Reemplazar diagrama ER en `docs/diagramas/er.drawio` por versión completa en notación Chen clásica (rectángulos, rombos, óvalos PK/atributo) con 11 entidades, 18 relaciones y cardinalidades (x,y) extraídas del diagrama original en papel

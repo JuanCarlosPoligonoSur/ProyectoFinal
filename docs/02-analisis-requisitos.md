@@ -91,8 +91,8 @@ Los requisitos no funcionales definen las restricciones de calidad del sistema. 
 | **Actor principal** | Usuario registrado |
 | **RF cubiertos** | RF-01, RF-02, RF-03, RF-04 |
 | **Precondiciones** | El usuario tiene sesión iniciada. No existe configuración para el mes en curso o quiere modificarla. |
-| **Flujo principal** | 1. El usuario accede a la pantalla de configuración del mes. 2. Introduce sus ingresos mensuales. 3. Introduce sus gastos fijos (alquiler, luz, teléfono, etc.). 4. La app calcula automáticamente el dinero disponible para gastar. 5. El usuario define el presupuesto por categorías. 6. Opcionalmente, define un objetivo de ahorro o personal. 7. Guarda la configuración. |
-| **Flujo alternativo A** | Si el usuario no introduce gastos fijos, la app usa 0 € y continúa. |
+| **Flujo principal** | 1. El usuario accede a la pantalla de configuración del mes. 2. Introduce sus ingresos mensuales. 3. La app muestra las plantillas de gastos fijos del hogar (alquiler, luz, teléfono, etc.); el usuario las revisa y confirma cuáles aplican al mes, generando un gasto por cada una seleccionada. 4. La app calcula automáticamente el dinero disponible para gastar. 5. El usuario define el presupuesto por categorías. 6. El usuario escribe sus promesas para el mes. 7. Opcionalmente, define un objetivo de ahorro o personal. 8. Guarda la configuración. |
+| **Flujo alternativo A** | Si el usuario no selecciona ninguna plantilla de gasto fijo, la app usa 0 € de gastos fijos y continúa. |
 | **Flujo alternativo B** | Si el presupuesto definido supera el dinero disponible, la app avisa con un mensaje de advertencia pero permite continuar. |
 | **Postcondiciones** | El mes queda configurado y el usuario puede empezar a registrar gastos diarios. |
 
@@ -133,7 +133,7 @@ Los requisitos no funcionales definen las restricciones de calidad del sistema. 
 | **Actor principal** | Usuario registrado |
 | **RF cubiertos** | RF-09, RF-10 |
 | **Precondiciones** | El usuario tiene sesión iniciada. Ha llegado el final del mes (o el usuario accede manualmente a la sección). |
-| **Flujo principal** | 1. El usuario accede a la sección de reflexión. 2. La app muestra las cuatro preguntas del método Kakebo. 3. El usuario responde a cada pregunta. 4. Guarda la reflexión. |
+| **Flujo principal** | 1. El usuario accede a la sección de reflexión. 2. La app muestra un resumen automático del mes (ingresos, gastos, ahorro conseguido vs. objetivo). 3. El usuario escribe su reflexión en texto libre. 4. Guarda la reflexión. |
 | **Flujo alternativo A** | El usuario puede dejar algunas preguntas sin responder y guardar igualmente. |
 | **Postcondiciones** | La reflexión queda registrada y asociada al mes en curso. |
 
