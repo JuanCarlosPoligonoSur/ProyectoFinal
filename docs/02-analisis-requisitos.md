@@ -61,6 +61,7 @@ Los requisitos no funcionales definen las restricciones de calidad del sistema. 
 
 | Actor | Descripción |
 |---|---|
+| **Usuario no registrado** | Persona que aún no tiene cuenta. Solo puede acceder a CU-00 (registro) y CU-06 (restablecer contraseña). |
 | **Usuario registrado** | Miembro del hogar con cuenta activa. Puede realizar todas las operaciones sobre los datos del mes en curso. |
 | **Sistema** | La aplicación móvil y el backend. Genera resúmenes y estadísticas automáticamente. |
 
