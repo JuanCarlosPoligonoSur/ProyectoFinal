@@ -27,6 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Reescribir apartado `1d. Estudio de mercado` de `docs/01-introduccion.md`: añadir metodología de validación (diagnóstico + 9 entrevistas), tabla de entrevistados con perfil e insight, hallazgos clave con evidencia directa (citas y nombres), perfil del usuario objetivo con frustraciones validadas, y renombrar la tabla comparativa de competidores como "Soluciones existentes y posición competitiva"
 - Actualizar `docs/02-analisis-requisitos.md` tabla de actores: añadir `Usuario no registrado` (interactúa con CU-00 y CU-06), alineando con el diagrama `casos-uso.drawio`; corregir actor principal de CU-06 de `Usuario registrado` a `Usuario no registrado`
 - Actualizar `docs/02-analisis-requisitos.md` CU-01: el paso de gastos fijos ahora refleja que se generan desde las plantillas del hogar (`PlantillaGastoFijo`); añadir paso de Promesas al flujo principal
 - Actualizar `docs/02-analisis-requisitos.md` CU-04: sustituir "cuatro preguntas del método Kakebo" por texto libre con resumen automático del mes, alineando el flujo con el campo `reflexion TEXT` del modelo

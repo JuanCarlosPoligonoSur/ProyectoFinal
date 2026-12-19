@@ -42,7 +42,61 @@ Desarrollar una aplicación móvil multiplataforma (iOS y Android) que implement
 
 ## 1d. Estudio de mercado
 
-### Soluciones existentes
+### Metodología de validación
+
+Las afirmaciones de este apartado no parten de suposiciones del autor sino de un proceso de investigación estructurado en dos fases.
+
+**Fase 1 — Diagnóstico.** Se realizó un análisis crítico de las entregas previas del proyecto, identificando tres problemas principales: la ausencia de competidores directos en el análisis inicial, la falta de validación del requisito de sincronización multi-dispositivo y la generalidad del perfil de usuario definido.
+
+**Fase 2 — Entrevistas de problema.** Se realizaron 9 entrevistas semiestructuradas con personas del entorno próximo y de grupos de interés. El guion se centró en cinco preguntas: si llevan control de gastos y cómo, cuándo fue la última vez que no anotaron un gasto, si lo gestionan solos o en familia, si han probado apps o Excel y por qué los dejaron, y qué les ha frustrado más del método que usan.
+
+| Entrevistado | Perfil | ¿Es el usuario objetivo? | Insight principal |
+|---|---|---|---|
+| Miguel | Hombre, no lleva control | ❌ | No siente la necesidad |
+| Vicente | Hombre, usuario de ActualBudget | ✅ | Frustración con sincronización entre dispositivos cuando hay gap temporal |
+| Tita Carmen | Mujer, libreta en papel | ✅ parcial | Abandono del hábito; *"ya tengo la idea de que ahorrar es imposible"* |
+| Nico | Hombre, no lleva control | ❌ | Le sobra algo cada mes, no siente necesidad |
+| Fani | Mujer, gestiona de cabeza | ❌ | Sin frustración, sin método |
+| Juan de Dios | Hombre, Excel con 5 cuentas | ❌ | Quiere automatización e integración bancaria; incompatible con anotación manual |
+| Papá | Hombre, libreta en pareja | ✅ | Gasto no anotado el día anterior por estar de viaje; confirma las tres hipótesis simultáneamente |
+| Nerea | Mujer, usa WhatsApp como registro | ✅ | Gastos hormiga; Fintonic falló por confusión con cuentas múltiples; pareja no anotaba |
+| Lourdes | Mujer, usa Google Calendar | ✅ parcial | Abandonó el Excel por barrera de acceso (portátil incómodo); gastos sin anotar como problema cotidiano |
+
+De las 9 personas entrevistadas, 4 no tienen el problema — lo que confirma que el usuario no es "todo el mundo". Las 5 personas que sí lo tienen presentan un patrón común: intentaron llevar un control, encontraron fricción con la herramienta disponible e improvisan soluciones inadecuadas (WhatsApp, Google Calendar, libreta).
+
+---
+
+### Hallazgos clave
+
+Las entrevistas permiten afirmar con evidencia lo siguiente:
+
+1. **El problema de anotar a posteriori existe y provoca olvidos.** Papá tuvo un gasto no anotado el día anterior porque estaba de viaje; Lourdes deja gastos sin contabilizar de forma habitual; Nerea resumió la situación con *"es día 12 y ya estoy a final de mes"*.
+
+2. **El abandono del hábito es una barrera más profunda que la herramienta.** Tita Carmen lleva la libreta desde hace años y no cierra bien las cuentas. Papá reconoce que *"hay que ser perseverante"*. Lourdes dejó el Excel por pereza y falta de acceso desde el móvil.
+
+3. **La sincronización entre dispositivos es una frustración real y confirmada.** Vicente sufre fallos de sincronización cuando hay un gap temporal (tiene que exportar el fichero por email e importarlo a mano). Nerea identificó que su pareja no anotaba gastos. Papá no pudo anotar porque la libreta estaba en casa.
+
+4. **Las apps de integración bancaria automática (Fintonic) no resuelven el problema de este usuario.** Nerea usó Fintonic y lo dejó porque la automatización bancaria se confundía con cuentas múltiples y transferencias internas. Esto confirma que el enfoque de anotación manual consciente es una ventaja diferencial, no una limitación.
+
+5. **La gente improvisa herramientas inadecuadas.** Nerea usa un grupo personal de WhatsApp; Lourdes usa el calendario de Google. El hueco de mercado existe y no está bien resuelto.
+
+---
+
+### Perfil del usuario objetivo
+
+El usuario de Kakebo Móvil es una **persona o unidad familiar** que quiere controlar sus gastos mensuales de forma activa, que lleva las cuentas de forma irregular o las ha abandonado, y que está dispuesta a anotar los gastos de forma manual como parte de un ritual consciente (a diferencia del usuario que busca automatización bancaria).
+
+Sus principales frustraciones son:
+
+1. Tiene que recordar los gastos a posteriori — se olvidan y el registro queda incompleto.
+2. Los cálculos y resúmenes los tiene que hacer sola a mano.
+3. Su pareja hace gastos que no siempre le comunica a tiempo.
+4. Empieza el método con motivación pero lo abandona antes de cerrar el año.
+5. No tiene visión rápida de cuánto le queda disponible en cada categoría.
+
+---
+
+### Soluciones existentes y posición competitiva
 
 | Solución | Tipo | Registro en el momento | Sincronización multi-dispositivo | Coste | Categorías personalizables |
 |---|---|---|---|---|---|
@@ -53,12 +107,6 @@ Desarrollar una aplicación móvil multiplataforma (iOS y Android) que implement
 | Kakeibo (app) | App Kakebo | ✅ | ❌ (local) | Freemium | ❌ (4 fijas) |
 | **Kakebo Móvil** | **App Kakebo** | **✅** | **✅ gratuita** | **Gratuito** | **✅** |
 
-### Hueco de mercado
+Las apps de control de gastos generalistas (Fintonic, YNAB) no están orientadas al método Kakebo y tienen mayor complejidad de uso. Las apps específicas de Kakebo existen pero presentan dos limitaciones validadas en entrevistas: la sincronización entre dispositivos es de pago o no existe (confirmado por Vicente), y las categorías son rígidas. Ninguna de las dos resuelve el problema de coordinación familiar gratuita.
 
-Las aplicaciones de control de gastos generalistas (Fintonic, YNAB) no están orientadas al método Kakebo y tienen mayor complejidad de uso. Las aplicaciones específicas de Kakebo existen pero presentan dos limitaciones principales: la sincronización entre dispositivos es de pago o no existe, y las categorías son rígidas.
-
-Kakebo Móvil se posiciona en el segmento de aplicaciones Kakebo para familias, ofreciendo sincronización gratuita entre dispositivos y categorías personalizables, con una interfaz fiel al espíritu visual del método original.
-
-### Público objetivo
-
-Familias o personas que quieren adoptar el método Kakebo para controlar sus gastos mensuales, que llevan las cuentas de forma irregular o las han abandonado, y que pueden tener más de un miembro del hogar realizando gastos.
+Kakebo Móvil se posiciona en el segmento de apps Kakebo para familias y personas con hábito de anotación manual, ofreciendo sincronización gratuita entre dispositivos y categorías personalizables, con una interfaz coherente con el espíritu visual del método original.
