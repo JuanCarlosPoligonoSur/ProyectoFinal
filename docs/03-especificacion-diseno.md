@@ -16,8 +16,8 @@ La sincronización entre dispositivos se realiza a través de la API REST: cada 
 
 ## 3.ii. Wireframes
 
-> *Pendiente: crear el fichero `docs/diagramas/wireframes.drawio` en Figma o draw.io.*
-> *A continuación se describe cada pantalla para guiar el diseño.*
+> Wireframes disponibles en [`diagramas/wireframes.html`](diagramas/wireframes.html) (boceto de baja fidelidad, 6 pantallas).
+> A continuación se describe cada pantalla.
 
 ### Mapa de navegación
 

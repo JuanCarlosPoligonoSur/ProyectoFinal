@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Crear `docs/diagramas/wireframes.html` con wireframes de baja fidelidad de las 6 pantallas del flujo principal (P-01 Login, P-02 Resumen del mes, P-03 Configurar el mes, P-04 Registrar gasto, P-05 Estadísticas, P-06 Reflexión de fin de mes)
+
 - Añadir entrevista 9 (Lourdes, Meet ups) a `docs/00-idea/entrevistas.md`: perfil individual, barrera de acceso (portátil → Excel abandonado, Google Calendar como workaround), gastos sin anotar; actualizar resumen, hallazgos e hipótesis revisada a 9 entrevistas
 - Crear `docs/diagramas/casos-uso.drawio` y `docs/diagramas/er.drawio` — XML válido; pendiente exportar PNG desde draw.io
 - Crear `docs/adr/0004-stack-tecnologico.md` con justificación de React Native + Node.js + PostgreSQL frente a alternativas — validado por el alumno
